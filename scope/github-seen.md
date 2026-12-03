@@ -45,6 +45,12 @@ append each pick** (owner/name, date of the issue) and commit it with the issue.
 - Neywa-Labs/mlx-audio — 26.11.26
 - fjaeckel/seriesoftubes — 26.11.26
 
+- hesprs/sync-engine — 3.12.26
+- StopBanning/toaster — 3.12.26
+- JunLin615/os-optics — 3.12.26 (first pick in the optics/photonics area)
+- ronak-create/FableCut — 3.12.26
+- SandroMaglione/inkline-town — 3.12.26
+
 ## On the radar (mentioned, not a pick: may be picked later)
 - hi-godot/godot-ai — 18.10.26
 - leemysw/yovoice — 18.10.26 (too new then; revisit after mid-November)
@@ -159,3 +165,41 @@ All reported `NOASSERTION` on the date shown. Check again before dismissing.
 - ncoevoet/facet — still NOASSERTION, now 392 stars.
 - zacharyfmarion/ori-studio — still NOASSERTION (origami design/validation; answers a live question).
 - seehiong/noteflow — no licence (web music IDE, text notation, 197 stars).
+
+## On the radar, 3.12.26 (mentioned, not a pick)
+- creightonlinza/forever-jukebox — 3.12.26 (MIT, 52★/10f, Infinite Jukebox replacement: local beat/segment
+  analysis via madmom + Essentia, REST API, web UI and offline PWA. Nearest thing this week to music
+  structure made visible; lost the slot on install cost — Python 3.11 + npm + ffmpeg, or Docker — and
+  foreverjukebox.com served a page with nothing but a title, so no hosted version could be confirmed.)
+- tskovlund/mcp-score — 3.12.26 (third appearance: 25★ in Nov, now 34★/9f, pushed daily. Still wants
+  Python 3.14+ and MuseScore 4.4.2+. Held only because FableCut took the agent slot.)
+- q3430468220-tech/photonics-layout-cookbook — 3.12.26 (MIT, 46★/8f, created 24.10.26, gdsfactory layout
+  on open foundry PDKs; simulation path runs out to Ansys Lumerical, i.e. commercial seats — os-optics
+  won the slot by needing no licence server. Layout half stands alone.)
+- CSCPadova/lytk — 3.12.26 (MIT, 2★/1f, University of Padova: LilyPond/MusicXML/MIDI/ABC through one
+  shared IR — the right approach to the format problem, far too thin to send him to.)
+- Dominik-Hagmann/lidar-scanner-ios — 3.12.26 (MIT, 6★/3f, on-device LiDAR scanning on iPhone/iPad to
+  point clouds, meshes and Gaussian splats; Roman Colchester-shaped and iPad-native, but a pointer.)
+
+## Rejected for a safety rule or star pattern, 3.12.26
+- mintdotgg/mint-playground (485★/52f, MIT source) — ~60 playable browser three.js experiences; was the
+  leading game candidate. Rule 3: the roster includes browser remakes of named commercial games. Also
+  the Mint-generated runtime assets load from the company CDN and are NOT under the source's MIT licence.
+- CloakHQ/CloakBrowser (35,301★), jo-inc/camofox-browser (12,594★), oss-invisible/playwright (2,594★) —
+  stealth browsers sold on defeating bot detection. Rule 3 (evasion), third week running at the top of
+  every `playwright` search.
+- valentderah/totk-pc-recomp (8,706★, MIT), undecuple/project-pyrrhus (192★), Shagg88/Athelas (230★) —
+  static recompilations / unofficial PC ports of commercial games, bring your own copy. Rule 3.
+- kajisho5/ffmpeg-skill (13,763★), iart-ai/motion-skills (2,561★), htdt/godogen (7,486★),
+  EL4CTEO/blender-skills (4,481★) — agent skill/prompt packs rather than software. Rule 6 on velocity
+  plus his stated dislike of prompt packs.
+- inikolax/remiqora (253★/35f, MIT) — radar 19.10.26 said "revisit November"; now eligible on age and
+  still left out: local text-to-music studio, i.e. prompt in / finished track out, the slop he dislikes.
+  timoncool/YuE2-Studio (2,726★/329f, MIT) same business, same answer.
+
+## Licence re-checks, 3.12.26 (all still NOASSERTION / none) — week seven
+- paulrosen/abcjs — still NOASSERTION, pushed 18.11.26 (unchanged). Still the one that matters most.
+- lodebar2026/dolce — still NOASSERTION (7th week), pushed 3.12.26, 110 stars.
+- ncoevoet/facet — still NOASSERTION, pushed 3.12.26, now 418 stars.
+- zacharyfmarion/ori-studio — still NOASSERTION, pushed 3.12.26, 40 stars.
+- davidmonterocrespo24/velxio — still NOASSERTION, pushed 2.12.26, now 4,164 stars.
