@@ -8,6 +8,12 @@ to Andrew on Thursdays. GitHub Weekly's scope is `scope/github.md`; it reads
 Andrew's whole-range interests note from his vault, and its routine starts at
 04:20 UTC on Thursdays.
 
+**Christmas 2026 (added 6.12.26):** Music Weekly runs in "Christmas mode" for the issues of
+12, 19 and 26 December (a dated block at the top of `scope/music.md`; it expires itself). The
+YouTube playlists live in `christmas/` (`playlists.json` is the data, `build_christmas.py`
+verifies every video id and builds `christmas/index.html`, served at
+`/andrew-newsletters/christmas/`).
+
 ## Two rules that break things silently
 
 **1. The CSS is email-safe on purpose.** Every colour is hardcoded. There are no

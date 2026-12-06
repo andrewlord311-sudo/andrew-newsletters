@@ -4,6 +4,50 @@
 start of every run, and it wins over anything in the prompt. It is the file
 Andrew edits to steer the newsletter — scope is data, not prompt.
 
+## ⭐ CHRISTMAS MODE — Saturdays 12, 19 and 26 December 2026 only
+
+**Andrew's request, 6.12.26:** *"From now until Christmas, modify the music newsletters to focus on Christmas instead. I'm looking for interesting, unexpected Xmas classical music from all eras, especially 20th and 21st century. Ultimately I'd like interesting YouTube playlists for Xmas."*
+
+**Check the issue's date.** If it is 12, 19 or 26 December 2026, this block applies and
+**overrides the section briefs below.** On or after 2 January 2027, ignore this whole
+block and run the normal newsletter again (nobody needs to edit this file).
+
+1. **Every section is Christmas-themed**, and every recommendation is Christmas, Advent,
+   Nativity or midwinter music. Weight it towards the 20th and 21st centuries, but from all
+   eras. The theme is **unexpected**: not Nutcracker, not Messiah, not Rutter, not the
+   carols everyone knows.
+2. **Hard exclusions still apply** (opera, Wagner/Berlioz/Liszt, Second Viennese School and
+   atonal music, minimalism, film music). Christmas operas and orchestral suites taken from
+   operas are out. Christmas oratorios, cantatas, masses, carols and instrumental pieces are fine.
+3. **Already published: do not repeat.** The playlist page `christmas/index.html`
+   (data in `christmas/playlists.json`, 47 verified pieces) is the starting stock: read
+   `playlists.json` first and never recommend anything in it as new. Link to the page from the
+   lede: https://andrewlord311-sudo.github.io/andrew-newsletters/christmas/
+4. **Sections, as Christmas:**
+   - *Listen this week*: 3 to 4 unexpected Christmas pieces, mixed eras, each with a working
+     YouTube link (YouTube is the point: he wants playlists).
+   - *A composer to explore*: a pre-2000 composer's Christmas music, with a route in.
+   - *New music*: a 21st-century tonal composer **by their Christmas or Advent music**, not
+     on `music-new-composers.md`. Still append them to that file after publishing.
+   - *Something to study*: one Christmas score or technique (carol harmonisation, how a
+     composer reworks a tune), IMSLP link ideal.
+   - *On the radio*: Radio 3 Christmas and Advent specials in the coming week (carol
+     services, Christmas Eve programmes), by the same method as below. If the schedule cannot be fetched, say so.
+   - *Live near Colchester*: carol services and Christmas concerts only (Colchester, Essex,
+     Suffolk, Cambridge).
+5. **The playlists are the real product.** After choosing the week's pieces, if you can
+   verify a YouTube link (`curl -s "https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=ID"`
+   returns a title), append it to the `added-weekly` playlist in `christmas/playlists.json`
+   (fields: `v` video id, `composer`, `work`, `who`, `note`), run
+   `python3 christmas/build_christmas.py` (it re-verifies every id and rebuilds the page),
+   and commit both files with the issue. If you cannot reach YouTube from the routine, link only
+   videos that appeared in your search results, never an id remembered from memory, and say
+   in your final message that the playlist page was not extended.
+6. Prefer **full, good performances** on official, label, choir or orchestra channels over
+   random uploads. Never link a "relaxing mix" or a compilation.
+7. Rating links and the `cat=` scheme are unchanged. Use `cat=xmas-listen` etc. only if the
+   collector already accepts them; otherwise keep the existing category names.
+
 ## Subject
 
 A Saturday-morning briefing that pushes Andrew to **listen to more, and explore

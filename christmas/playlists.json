@@ -1,0 +1,375 @@
+{
+ "updated": "2026-12-06",
+ "playlists": [
+  {
+   "id": "before-1900",
+   "title": "Before 1900, with a twist",
+   "blurb": "Not the usual carols: a violin telling the Nativity in a retuned tuning, Mozart with real sleigh bells, Schumann's Christmas bogeyman, and a Saint-Saëns oratorio written at 23.",
+   "tracks": [
+    {
+     "v": "7RjAXOcTebI",
+     "composer": "Praetorius",
+     "work": "Es ist ein Ros entsprungen (Lo, how a rose)",
+     "who": "VOCES8",
+     "note": "The 1609 harmonisation. A good, quiet doorway in."
+    },
+    {
+     "v": "t0p_OcEeg3g",
+     "composer": "Biber",
+     "work": "Mystery Sonata no. 3, 'The Nativity'",
+     "who": "Bjarte Eike, Barokksolistene",
+     "note": "Solo violin with the strings retuned (scordatura), so the instrument itself sounds strange and old."
+    },
+    {
+     "v": "UT5tGj4iJso",
+     "composer": "Charpentier",
+     "work": "Noëls sur les instruments, H.534",
+     "who": "",
+     "note": "French Christmas tunes dressed up as a baroque instrumental suite."
+    },
+    {
+     "v": "DV5hkE_D_q4",
+     "composer": "Corelli",
+     "work": "Christmas Concerto, Op. 6 no. 8",
+     "who": "Voices of Music",
+     "note": "Marked on the score as written for Christmas night; the pastoral finale is the famous bit."
+    },
+    {
+     "v": "8SmBJe44vPo",
+     "composer": "Locatelli",
+     "work": "Concerto grosso in F minor, Op. 1 no. 8 (for Christmas)",
+     "who": "Akademie für Alte Musik Berlin",
+     "note": "Corelli's less-played rival in the same Christmas genre."
+    },
+    {
+     "v": "CNsH5x6_RZ0",
+     "composer": "Mozart",
+     "work": "German Dance no. 3, K.605, 'Sleigh Ride'",
+     "who": "Vienna Radio Symphony Orchestra",
+     "note": "Three minutes, with a posthorn and genuine sleigh bells."
+    },
+    {
+     "v": "p78EhTtN9RA",
+     "composer": "Schumann",
+     "work": "Knecht Ruprecht, Album for the Young Op. 68 no. 12",
+     "who": "Cory Hall",
+     "note": "Knecht Ruprecht is St Nicholas's gruff helper. A Schumann miniature you may know under a different title."
+    },
+    {
+     "v": "wsRej3CM6M8",
+     "composer": "Tchaikovsky",
+     "work": "December: Christmas (The Seasons)",
+     "who": "Vladimir Ashkenazy",
+     "note": "Not the Nutcracker: a Christmas waltz from the piano set he wrote one month at a time."
+    },
+    {
+     "v": "Sr7WiMBYzAE",
+     "composer": "Saint-Saëns",
+     "work": "Oratorio de Noël, Op. 12",
+     "who": "Christoph Poppen, Deutsche Radio Philharmonie",
+     "note": "A Christmas oratorio he wrote when he was 23, with a harp-and-organ pastoral."
+    }
+   ]
+  },
+  {
+   "id": "twentieth",
+   "title": "The 20th century (tonal and modal)",
+   "blurb": "From your own territory: Walton, Holst, Vaughan Williams, Finzi, Poulenc, Honegger and more. Nothing atonal; the biggest pieces are near the end.",
+   "tracks": [
+    {
+     "v": "U_LtsBPCHh0",
+     "composer": "Walton",
+     "work": "Make we joy now in this fest",
+     "who": "The Sixteen",
+     "note": "Three minutes of pure Walton swagger on a medieval text."
+    },
+    {
+     "v": "TAX36nnIvpY",
+     "composer": "Frank Bridge",
+     "work": "Sir Roger de Coverley (A Christmas Dance)",
+     "who": "Richard Hickox",
+     "note": "Bridge's 1922 string piece: a country dance tune with a Christmas party feel."
+    },
+    {
+     "v": "Vl3woIqiQaU",
+     "composer": "Charles Ives",
+     "work": "A Christmas Carol",
+     "who": "Theatre of Voices",
+     "note": "Ives in gentle mode. Two and a half minutes."
+    },
+    {
+     "v": "0A4myTPyBKw",
+     "composer": "Poulenc",
+     "work": "Quatre motets pour le temps de Noël",
+     "who": "Netherlands Chamber Choir",
+     "note": "Four short a cappella motets; the last, Hodie Christus natus est, is the showstopper."
+    },
+    {
+     "v": "qd_2uBBTPkI",
+     "composer": "Holst",
+     "work": "Christmas Day (choral fantasia on old carols)",
+     "who": "",
+     "note": "A fantasia that weaves carols together, with a hush at the heart of it."
+    },
+    {
+     "v": "52b5ntrop3U",
+     "composer": "Warlock",
+     "work": "Bethlehem Down",
+     "who": "Choir of Trinity College Cambridge",
+     "note": "Gloriously chromatic for a carol, and very Warlock."
+    },
+    {
+     "v": "ibsXhPjubxU",
+     "composer": "Warlock",
+     "work": "Adam lay ybounden",
+     "who": "Choir of St John's College, Cambridge",
+     "note": "A minute and a quarter that has stayed in the repertoire."
+    },
+    {
+     "v": "LmBMrOZUAOg",
+     "composer": "Samuel Barber",
+     "work": "Die Natali, Op. 37 (chorale preludes for Christmas)",
+     "who": "",
+     "note": "Barber's orchestral variations on carols; the Silent Night section is a little masterpiece."
+    },
+    {
+     "v": "SEaZ5EqocMU",
+     "composer": "Honegger",
+     "work": "Une Cantate de Noël",
+     "who": "Jurowski, London Philharmonic",
+     "note": "1953, near the end of his life. Ends with carols breaking in from everywhere."
+    },
+    {
+     "v": "MnDNbcHuOmk",
+     "composer": "Vaughan Williams",
+     "work": "Fantasia on Christmas Carols",
+     "who": "Stephen Varcoe",
+     "note": "Baritone, choir and orchestra; the Christmas piece to put beside the Planets."
+    },
+    {
+     "v": "Vq-KHg6wWq0",
+     "composer": "Finzi",
+     "work": "In terra pax (Christmas scene), Op. 39",
+     "who": "Julia Doyle and others",
+     "note": "Starts on a frosty Christmas Eve and ends with the angels. Quietly one of the best."
+    },
+    {
+     "v": "y1QWk5Qi5cQ",
+     "composer": "Britten",
+     "work": "A Ceremony of Carols",
+     "who": "Choir of Westminster Abbey",
+     "note": "Treble voices and harp. The one famous piece on this list, kept for the end."
+    }
+   ]
+  },
+  {
+   "id": "twentyfirst",
+   "title": "New carols: the 21st century",
+   "blurb": "Living composers, tonal and modal, mostly short. Several are carols commissioned by King's College, Cambridge. Some of these names may be new to you.",
+   "tracks": [
+    {
+     "v": "a-RYaN-08FU",
+     "composer": "Arvo Pärt",
+     "work": "Seven Magnificat Antiphons",
+     "who": "Holst Singers, Stephen Layton",
+     "note": "Seven short Advent antiphons, each a few lines of plainchant-like text set in Pärt's hushed style."
+    },
+    {
+     "v": "G4ke93z-_Z0",
+     "composer": "Arvo Pärt",
+     "work": "Christmas Lullaby",
+     "who": "Tallinn Chamber Orchestra",
+     "note": "A short, still lullaby."
+    },
+    {
+     "v": "SAFH-uHWSLU",
+     "composer": "Judith Weir",
+     "work": "Illuminare, Jerusalem",
+     "who": "Choir of King's College, Cambridge",
+     "note": "Written for the King's Christmas Eve service. Your favourite living composer, in two minutes."
+    },
+    {
+     "v": "t_8dKBfO-bA",
+     "composer": "Judith Weir",
+     "work": "Drop down, ye heavens (Advent Prose)",
+     "who": "Peterhouse Choir",
+     "note": "More Weir, for Advent."
+    },
+    {
+     "v": "GNoe7M3nn_Q",
+     "composer": "Dobrinka Tabakova",
+     "work": "Good-will to men, and peace on Earth",
+     "who": "Choir of The Queen's College, Oxford",
+     "note": "You met her in the 10 October issue; here is her Christmas side."
+    },
+    {
+     "v": "feEGsaeQtJU",
+     "composer": "Cheryl Frances-Hoad",
+     "work": "Good Day, Sir Christemas!",
+     "who": "Sansara",
+     "note": "Essex-born, in the 31 October issue; this is a medieval carol text with a modern grin."
+    },
+    {
+     "v": "7ke-B9EdHZM",
+     "composer": "Cecilia McDowall",
+     "work": "Of a Rose",
+     "who": "The Sixteen",
+     "note": "A new rose carol to set beside the Praetorius."
+    },
+    {
+     "v": "DWPDtWRlEuk",
+     "composer": "Cecilia McDowall",
+     "work": "There is no rose",
+     "who": "King's College, Cambridge",
+     "note": "A King's carol commission from 2021."
+    },
+    {
+     "v": "HD6ZsTeCLDU",
+     "composer": "Sally Beamish",
+     "work": "In the Stillness",
+     "who": "Choir of Trinity College Cambridge",
+     "note": "A short carol of calm."
+    },
+    {
+     "v": "d_UBxEzVWlU",
+     "composer": "Jonathan Dove",
+     "work": "The Three Kings",
+     "who": "VOCES8",
+     "note": "A carol about the journey of the Magi."
+    },
+    {
+     "v": "ev-xuJx4JvQ",
+     "composer": "Ēriks Ešenvalds",
+     "work": "O Emmanuel",
+     "who": "Stephen Layton",
+     "note": "Latvian, born 1977; an Advent antiphon."
+    },
+    {
+     "v": "e6HVCqQStRE",
+     "composer": "Eric Whitacre",
+     "work": "Lux Aurumque",
+     "who": "",
+     "note": "Light and gold: tightly packed chords that glow."
+    },
+    {
+     "v": "AOfX7xpHGEg",
+     "composer": "Gabriel Jackson",
+     "work": "The Christ Child",
+     "who": "Harvard Memorial Church choir",
+     "note": "A newer carol from a composer who writes mainly for choirs."
+    }
+   ]
+  },
+  {
+   "id": "roots",
+   "title": "Folk roots and faraway Christmases",
+   "blurb": "Where the carol tunes actually come from: Bartók's Romanian colinde, the Ukrainian original of 'Carol of the Bells', a Swedish Christmas hymn, an Argentine Christmas, Estonian and Czech.",
+   "tracks": [
+    {
+     "v": "0Kr70fSuOkE",
+     "composer": "Bartók",
+     "work": "Romanian Christmas Carols (Colinde), Sz.57",
+     "who": "Zoltán Kocsis",
+     "note": "Bartók's piano settings of Romanian carols: Christmas as a pocket-size folk-music collection."
+    },
+    {
+     "v": "wrTsPgx8CFU",
+     "composer": "Leontovych",
+     "work": "Shchedryk",
+     "who": "Choir Homin",
+     "note": "The Ukrainian original of 'Carol of the Bells', and without the bells."
+    },
+    {
+     "v": "hiNmeLi8QyA",
+     "composer": "Veljo Tormis",
+     "work": "Joulud tullevad (Christmas is coming)",
+     "who": "Voyces",
+     "note": "Estonian choral folk-song treatment by one of the great Baltic choral composers."
+    },
+    {
+     "v": "31UYUhXxEWg",
+     "composer": "Hugo Alfvén",
+     "work": "Julsång",
+     "who": "S:t Jacobs Vokalensemble",
+     "note": "A Swedish Christmas hymn for choir."
+    },
+    {
+     "v": "zFDYdXRjq2w",
+     "composer": "Ariel Ramírez",
+     "work": "Navidad Nuestra",
+     "who": "Grupo Alturas",
+     "note": "An Argentine Nativity, with the story told in local folk rhythms."
+    },
+    {
+     "v": "J5gZ6h2azc8",
+     "composer": "Jakub Jan Ryba",
+     "work": "Czech Christmas Mass ('Hej, mistře!')",
+     "who": "Ensemble Inégal",
+     "note": "Folk-like and joyful. Played in Czech churches every Christmas, almost unknown elsewhere."
+    }
+   ]
+  },
+  {
+   "id": "quiet",
+   "title": "Quiet: for late on Christmas Eve",
+   "blurb": "Short, still pieces for when the house has gone quiet.",
+   "tracks": [
+    {
+     "v": "wzN1UzVa7zA",
+     "composer": "Herbert Howells",
+     "work": "A Spotless Rose",
+     "who": "Apollo5",
+     "note": "Howells at his most hushed."
+    },
+    {
+     "v": "05bqn6gVBFI",
+     "composer": "Brahms",
+     "work": "Es ist ein Ros entsprungen, Op. 122 no. 8 (piano transcription)",
+     "who": "Igor Levit",
+     "note": "One of the last things Brahms wrote, after Clara's death. The title is the Christmas rose tune."
+    },
+    {
+     "v": "y8OhDRdkQ10",
+     "composer": "Max Reger",
+     "work": "Mariä Wiegenlied, Op. 76 no. 52",
+     "who": "Renée Fleming",
+     "note": "Mary's lullaby, in a gentle post-Brahms style."
+    },
+    {
+     "v": "FrMqYIamtM4",
+     "composer": "John Ireland",
+     "work": "The Holy Boy",
+     "who": "Choir of Trinity College Cambridge",
+     "note": "Originally a piano prelude from 1913, here sung."
+    },
+    {
+     "v": "LkPSu0_KFcA",
+     "composer": "Messiaen",
+     "work": "La Nativité du Seigneur: Les bergers",
+     "who": "Marcel Dupré",
+     "note": "Organ shepherds, in Messiaen's modes. A pure sound with no tune."
+    },
+    {
+     "v": "Hl_4W5sBSRk",
+     "composer": "John Tavener",
+     "work": "The Lamb",
+     "who": "VOCES8",
+     "note": "Almost a children's rhyme, and yet it is heard every Christmas."
+    },
+    {
+     "v": "nbyUZkBHCko",
+     "composer": "Arvo Pärt",
+     "work": "Bogoróditse Djévo",
+     "who": "Choir of King's College, Cambridge",
+     "note": "A song of the Mother of God to end on."
+    }
+   ]
+  },
+  {
+   "id": "added-weekly",
+   "title": "Added week by week",
+   "blurb": "New finds from each Saturday's Music Weekly, up to Boxing Day.",
+   "tracks": []
+  }
+ ]
+}
