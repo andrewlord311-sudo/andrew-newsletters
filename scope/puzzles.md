@@ -4,6 +4,18 @@
 every run and treats it as authoritative. To change the newsletter, edit this file — you do
 not need to touch the scheduled task's prompt.
 
+## ⏸️ ONE-WEEK PAUSE — Friday 11 December 2026 only (Andrew, 7.12.26)
+
+*"Stop the puzzle newsletter for the next week. Just for one week only."*
+
+**If today is Friday 11 December 2026, do not research or write an issue.** Do only this:
+add the line `<!-- Skipped 11 December 2026 at Andrew's request -->` just before `</body>` in
+`puzzles.html`, change **nothing else** (in particular leave "Week of 4 December 2026" exactly
+as it is: that old date is what makes the emailer hold the send back), then commit and push as
+usual. That small commit also stops the watchdog reporting a missed run.
+
+**On any other date, ignore this block** and publish normally (18 December onwards).
+
 ## Subject
 
 A weekly roundup of Andrew's favourite kinds of puzzle, timed to land Friday morning so there's
