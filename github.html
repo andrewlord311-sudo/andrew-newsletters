@@ -89,272 +89,274 @@ code{background:#E6EFEC; padding:0 .25rem; font-size:.9em;}
   <div class="masthead">
     <p class="kicker">GitHub Weekly</p>
     <h1>Things worth trying</h1>
-    <p class="issue">Week of 3 December 2026</p>
+    <p class="issue">Week of 10 December 2026</p>
   </div>
 
   <div class="body">
 
-    <p class="lede">Five picks, five areas, and one of them is a first: <strong>optical design</strong>
-    has never had a pick in this newsletter, which is odd given it is the field you actually work in.
-    It gets a slot this week because something turned up that installs with one <code>pip</code> command
-    and needs no licence server &mdash; the usual reason that corner stays empty. Music keeps its slot
-    on merit: it remains the best-rated area here, and this week's is a browser tab, free, with a demo
-    you can press without a microphone. Games have still never been rated below a shrug, so the game is
-    a real one and it is finishable in an evening by design. Video keeps the projects slot and gets the
-    most directly useful pick of the five. Photography still has exactly one rating in its history and
-    it is a thumbs-down, so for the second week running there is <strong>no photography pick</strong> &mdash;
-    that is your ratings talking, not an empty week. Three of the five are a web address and nothing
-    else. Nothing was downloaded or run: every claim below is what a project says about itself, weighed
-    against forks, open issues and when it was last touched &mdash; except the links, which I opened to
-    check they load.</p>
+    <p class="lede">Your ratings moved two things this week. <strong>Optical design got its first ever
+    rating and it was a thumbs-down</strong> &mdash; so last week's experiment in your own professional
+    field was a one-week experiment, and the slot goes elsewhere rather than being defended. Photography
+    is unchanged at one rating, also down, so it stays unsearched for a third week. Music remains the
+    best-rated area by a distance, and it takes <strong>two</strong> of the five slots, which is the most
+    the rules allow: a full DAW that runs in a browser tab, and a notation and tablature editor for the
+    Windows machine that is a genuinely surprising thing to find at thirty-four stars. Against that,
+    something that has never appeared here at all: <strong>teaching children to read</strong>, from a
+    parent who built it for his own six-year-old, and which happens to be built on exactly the stack you
+    use. The game is on your iPad from the App Store and makes no network requests at all. Nothing was
+    downloaded or run: every claim below is what a project says about itself, weighed against forks, open
+    issues and when it was last pushed &mdash; and the three web addresses were requested, which tells
+    you they answer, and nothing more than that.</p>
 
     <h2>Try this weekend</h2>
-    <p class="section-note">One Obsidian plugin, one browser tab, and one <code>pip install</code> in the field you do for a living.</p>
+    <p class="section-note">A browser tab, a free web app you can hand to a child, and one Windows installer.</p>
 
     <div class="piece">
-      <p class="work">Sync Engine</p>
-      <p class="composer">Obsidian vault sync through storage you already own &middot; a plugin, installed from inside Obsidian</p>
-      <p class="why"><strong>What it is.</strong> An Obsidian plugin that synchronises a vault across
-      devices using a storage backend <em>you</em> choose &mdash; S3, WebDAV, Google Drive or Dropbox &mdash;
-      with <strong>client-side encryption</strong>, glob-based rules for what syncs and what does not,
-      several conflict strategies, and a modular SDK so backends and extras are installed separately
-      rather than bundled. It is on its v3.0 rewrite, and the project describes itself as completely
-      open source and free to use and distribute, with &ldquo;no hidden telemetry or third-party
-      server&rdquo; in the path your notes take.</p>
-      <p class="why"><strong>Why it is for you.</strong> You run two vaults on different plumbing &mdash;
-      one through git, one through a cloud folder &mdash; and the awkward part has never been the Mac,
-      it has been getting a vault onto a phone that cannot see the folder the vault lives in. A plugin
-      that is deliberately agnostic about the backend is the right shape for that problem, because it
-      moves the question from &ldquo;which cloud does this phone support&rdquo; to &ldquo;which bucket
-      do I point it at&rdquo;, and the same plugin runs wherever Obsidian runs. The glob rules matter
-      too, more than they look: you have folders that are deliberately kept off GitHub, and a sync tool
-      whose include/exclude rules are first-class is a tool you can point at a vault with private
-      corners without holding your breath.</p>
-      <p class="why"><strong>To try it.</strong> Entirely inside Obsidian on the Mac: install
-      <em>Sync Engine</em> from the community plugin browser, enable it, open <em>Module
-      management</em> and install only the backend you want, then fill in the credentials for that
-      service. No <code>curl | sh</code>, no <code>sudo</code>, no account with the project itself.
-      Twenty minutes, and the honest way to spend them is pointing it at a <strong>copy</strong> of a
-      vault rather than the real one, until you have watched it resolve a conflict you caused on purpose.</p>
-      <p class="risk"><strong>Risk.</strong> MIT, stated in the repository. <strong>477 stars, 38 forks,
-      3 open issues</strong>, created 4 March 2026 and pushed yesterday &mdash; nine months old and
-      genuinely active. The star-to-fork ratio is about twelve to one, which is higher than I like but
-      not in the range that looks bought. Two things to know before you trust it with notes. First, the
-      modular design means <strong>code arrives after you install the plugin</strong>: module discovery
-      loads from the project's own domain, <code>sync.consensia.cc</code>, with a GitHub raw URL as a
-      documented fallback &mdash; reasonable, and still a supply chain you should know exists. Second,
-      the README <strong>does not list supported platforms at all</strong>, so whether the mobile apps
-      behave as well as the desktop one is not something it claims and not something I can test; treat
-      phone and tablet as unverified. You supply your own storage credentials, and whichever cloud you
-      pick may cost money &mdash; that is on the backend, not the plugin. The project calls its sync
-      algorithm &ldquo;battle-tested&rdquo;; that is its own description, which is exactly why the first
-      run should be on a copy.</p>
-      <p class="meta">477 stars &middot; 38 forks &middot; 3 open issues &middot; MIT &middot; created 4 March 2026 (9 months old) &middot; last pushed 2 December 2026</p>
-      <a class="listen" href="https://sync.consensia.cc">The project's site</a><a class="score-link" href="https://github.com/hesprs/sync-engine">On GitHub</a>
+      <p class="work">openDAW</p>
+      <p class="composer">A full digital audio workstation that runs in a browser tab &middot; the Mac, at opendaw.studio</p>
+      <p class="why"><strong>What it is.</strong> A web-based DAW &mdash; not a toy, not a loop player:
+      stock instruments and effects, and plugin hosting through <strong>WebCLAP</strong>, the browser port
+      of the CLAP plugin standard. The project states its terms in four words on its own front page:
+      <em>no sign-up, no paywalls, no tracking, no user profiling</em>. It also states, unprompted, that
+      it does not use AI to generate music. The hosted build calls itself a <strong>prototype</strong>,
+      and the page title describes it as a web-based DAW for music education.</p>
+      <p class="why"><strong>Why it is for you.</strong> This is the clearest case this newsletter has had
+      of the thing you asked for in your own words &mdash; a copy of software that is usually expensive.
+      A DAW is the archetype of that: the paid ones cost real money and tie you to one machine. But the
+      more interesting reason is the browser. Your music and video machine is the Windows PC and it is
+      short of RAM; the machine you actually sit at is the Mac; and the thing you pick up after dinner is
+      an iPad that cannot run any of it. A DAW that is a URL is the only shape of DAW that is indifferent
+      to which of those three you are holding. And because it hosts CLAP plugins in the browser, it is
+      also the most direct way to see what that standard can actually do without installing a plugin host
+      first.</p>
+      <p class="why"><strong>To try it.</strong> Open <strong>opendaw.studio</strong>. That is the whole
+      instruction &mdash; no account, no download, no payment, twenty minutes to find out whether the
+      thing is real. Running it yourself is a much bigger job and not the way in: the README's local setup
+      wants Node 23+, a nightly Rust toolchain with the <code>wasm32</code> target, mkcert and a
+      self-signed dev certificate, because the audio engine is compiled to WebAssembly. Nothing is piped
+      into a shell and nothing asks for <code>sudo</code>, but this is a build, not an install. Start with
+      the hosted tab.</p>
+      <p class="risk"><strong>Risk.</strong> <strong>AGPL-3.0</strong>, held by one named author, Andr&eacute;
+      Michelle &mdash; note that AGPL is a stronger copyleft than you may be used to, which matters if you
+      ever host a modified copy, and not at all if you just use it. Bundled parts carry their own licences:
+      the icons are CC BY 3.0 and a ported mastering plugin is GPL-3.0. <strong>2,539 stars, 252 forks, 55
+      open issues</strong>, created February 2025, pushed yesterday &mdash; a ten-to-one star-to-fork ratio
+      and an issue count that looks like a real project being worked on rather than a launch. Three honest
+      cautions. It calls itself a prototype, and you should believe it. <strong>It never claims to work on
+      a tablet</strong> &mdash; the README lists a PWA and a desktop wrapper as things it would <em>like</em>
+      help building, so the iPad is my inference from it being a web app, not its promise; try it there
+      before you plan around it. And the cloud features it mentions (cloud plugins, backups, live rooms)
+      are the one place the no-account claim is not spelled out, so treat anything that leaves the tab as
+      unverified.</p>
+      <p class="meta">AGPL-3.0 &middot; 2,539 stars &middot; 252 forks &middot; created 18 February 2025 &middot; last pushed 9 December 2026</p>
+      <p>
+        <a class="listen" href="https://opendaw.studio">Open it in a tab</a>
+        <a class="score-link" href="https://github.com/andremichelle/openDAW">Repository</a>
+      </p>
       <div class="rate">
         <span class="rate-label">Rate this</span>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-vault&amp;item=hesprs-sync-engine&amp;rating=up">&#128077; Loved it</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-vault&amp;item=hesprs-sync-engine&amp;rating=mid">&#128578; Good</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-vault&amp;item=hesprs-sync-engine&amp;rating=down">&#128078; Not for me</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-music&amp;item=andremichelle-opendaw&amp;rating=up">&#128077; Loved it</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-music&amp;item=andremichelle-opendaw&amp;rating=mid">&#128578; Good</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-music&amp;item=andremichelle-opendaw&amp;rating=down">&#128078; Not for me</a>
       </div>
     </div>
 
     <div class="piece">
-      <p class="work">Toaster</p>
-      <p class="composer">Hears what is playing and writes it out as live code &middot; a browser tab, free, no account</p>
-      <p class="why"><strong>What it is.</strong> Toaster listens to whatever your computer is playing
-      and transcribes it, by ear, into <strong>live Strudel code</strong> &mdash; each part of the music
-      becoming a named line that lights up as that part sounds. It can take audio from a browser tab,
-      the microphone, a file, a line-in or a radio stream. It will save what it heard as code or as a
-      <strong>MIDI file</strong>, and it will rebuild a song out of its own sounds. There are visuals
-      attached &mdash; scenes, a CRT filter, webcam gesture control &mdash; which are beside the point
-      but hard to stop watching. The project is careful about what it claims: it says it uses
-      <strong>no AI</strong>, and that the result is &ldquo;a live sketch of the song, not a perfect copy.&rdquo;</p>
-      <p class="why"><strong>Why it is for you.</strong> Two reasons, and the second is the real one.
-      The obvious one is that making music with code is already something you do &mdash; writing MIDI
-      from scratch, sonification, generative scores &mdash; and this is a machine that turns sound into
-      code in the direction you normally have to go by hand, with a MIDI export at the end of it. The
-      better one is what the display actually shows you: a piece of music pulled apart into named,
-      separately running lines, each lighting up when it enters and going quiet when it leaves. That is
-      a texture map drawn in real time, and watching one build and empty out is a direct, visual answer
-      to the question you keep circling &mdash; how parts combine into a whole, and what is actually
-      sounding at any instant. It is a crude analyst and a genuinely interesting mirror.</p>
-      <p class="why"><strong>To try it.</strong> Open <a href="https://toaster.locust.lol">toaster.locust.lol</a>
-      and press <em>hear it on a demo song</em>. The project states plainly that this needs <strong>no
-      microphone and no account</strong> &mdash; a built-in beat plays and the code writes itself. That
-      is ten minutes, and it is the whole decision. If it holds you, the next step is pointing it at a
-      browser tab with system audio shared, and then at something of your own. There are unsigned
-      desktop builds for macOS 13+ (unzip, drag to Applications, allow audio recording, and expect to
-      use <em>Open Anyway</em> the first time); from source it is Node and <code>npm install</code>,
-      <code>npm start</code>, which on a Mac compiles Swift helpers with the Xcode command line tools.</p>
-      <p class="risk"><strong>Risk.</strong> MIT. <strong>183 stars, 13 forks, 4 open issues</strong>,
-      created <strong>16 October 2026</strong> &mdash; that is 48 days, so it clears the 30-day line but
-      not by much, and the fourteen-to-one star-to-fork ratio is the kind of gap that usually means
-      attention has outrun use. Treat it as new. On your data it is unusually clean: the project says
-      audio never leaves your device, and the site counts visits anonymously without cookies. The
-      network calls it does admit to are small and listed &mdash; GitHub for updates and the star count,
-      <code>strudel.cc</code> when you deliberately open code there, Apple's iTunes Search for cover art
-      if you use the radio feature. The one paid corner: <strong>Spotify browsing and playback needs
-      your own Spotify developer app and a Premium account</strong>, so leave that feature alone; nothing
-      else requires it. The desktop builds are unsigned on both platforms, which is a trust decision you
-      are making, not a bug. The browser version <strong>does not claim to work on a tablet or a phone</strong>
-      &mdash; and the iPhone and Apple TV app on the App Store is a third party's, not this project's,
-      so do not treat it as the same software.</p>
-      <p class="meta">183 stars &middot; 13 forks &middot; 4 open issues &middot; MIT &middot; created 16 October 2026 (48 days old) &middot; last pushed 28 November 2026</p>
-      <a class="listen" href="https://toaster.locust.lol">Open it in a tab</a><a class="score-link" href="https://github.com/StopBanning/toaster">On GitHub</a>
+      <p class="work">Yara Reads</p>
+      <p class="composer">Stories a child can sound out, built on Cloudflare Workers &middot; any browser, free, no account</p>
+      <p class="why"><strong>What it is.</strong> A free reading app for children who have just learned
+      their phonics sounds. The point of it is a constraint most reading apps do not bother with:
+      <strong>every word in a story is checked, word by word, against the sounds the child actually
+      knows</strong>, and tapping a word breaks it into those sounds. There is a <code>npm run check</code>
+      script that does the checking, and the instruction to authors is explicitly to rewrite the story
+      rather than loosen the sound rules. A parent wrote it for his six-year-old daughter; the first story
+      was written by his son.</p>
+      <p class="why"><strong>Why it is for you.</strong> Two reasons, and the second is the one I would
+      not have guessed. The first is the obvious one: phonics is on your own list of things you teach, and
+      this is the rare teaching app whose design decision is <em>restraint</em> &mdash; the same instinct
+      behind your own learning games, where the content is pinned to what has actually been covered rather
+      than to what looks impressive. The second is that it is <strong>a Cloudflare Worker with D1 and
+      R2</strong>, MIT-licensed and small. That is your stack, and this is a complete, legible, working app
+      written in it by one person &mdash; so it doubles as the best kind of reference: not a tutorial, a
+      thing that runs. Worth reading even if nobody in the house needs it.</p>
+      <p class="why"><strong>To try it.</strong> Open <strong>yarareads.finereli.com</strong> on the iPad
+      and hand it over. It works signed out, with progress kept in the browser; the README says no account
+      is needed for that. Ten minutes. If you then want to read the code or run your own, that is a
+      separate evening and a bigger ask: <code>npm install</code>, Wrangler, a D1 database, an R2 bucket,
+      migrations, a generated word dictionary and <strong>Workers AI enabled on your Cloudflare
+      account</strong> for the spoken words. No <code>curl | sh</code>, no <code>sudo</code>.</p>
+      <p class="risk"><strong>Risk.</strong> Code <strong>MIT</strong>; the stories and pictures are
+      <strong>CC BY 4.0</strong>, which is a licence on content, not code &mdash; worth knowing if you ever
+      reuse a story. <strong>30 stars, 2 forks, 1 open issue</strong>, created 5 October 2026, so 66 days
+      old and the right side of the 30-day rule; last pushed 29 November. Be clear about what that means:
+      <strong>this is one parent's project with two forks and no support promise</strong>, and if he stops,
+      it stops. Data: signed-out use stays in the browser; with an account, data goes to his D1 and
+      pictures to his R2, and sign-in runs through his own <code>login.finereli.com</code>, which the
+      README says serves only his apps &mdash; so an account here means trusting one individual's
+      infrastructure with a child's reading progress. Signed out avoids that entirely, which is how I would
+      use it. Two practical gaps he states himself: the voice recordings are not in the repository, so
+      self-hosted sound tiles are silent until you record your own, and the optional "bring your own books"
+      feature needs an MCP-capable agent. It is a web app; it never names the iPad specifically.</p>
+      <p class="meta">MIT (stories CC BY 4.0) &middot; 30 stars &middot; 2 forks &middot; created 5 October 2026 &middot; last pushed 29 November 2026</p>
+      <p>
+        <a class="listen" href="https://yarareads.finereli.com">Open it in a tab</a>
+        <a class="score-link" href="https://github.com/finereli/yarareads">Repository</a>
+      </p>
       <div class="rate">
         <span class="rate-label">Rate this</span>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-music&amp;item=stopbanning-toaster&amp;rating=up">&#128077; Loved it</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-music&amp;item=stopbanning-toaster&amp;rating=mid">&#128578; Good</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-music&amp;item=stopbanning-toaster&amp;rating=down">&#128078; Not for me</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-teaching&amp;item=finereli-yarareads&amp;rating=up">&#128077; Loved it</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-teaching&amp;item=finereli-yarareads&amp;rating=mid">&#128578; Good</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-teaching&amp;item=finereli-yarareads&amp;rating=down">&#128078; Not for me</a>
       </div>
     </div>
 
     <div class="piece">
-      <p class="work">OS Optics</p>
-      <p class="composer">Optical design and simulation in Python, no licence server &middot; the Mac, one pip install</p>
-      <p class="why"><strong>What it is.</strong> An MIT-licensed Python engine for optical design and
-      physics simulation: 3D ray tracing, Gaussian beams, polarisation, interference, PSF and MTF,
-      ghost analysis and cavities, with a catalogue of over three thousand components. You drive it
-      three ways &mdash; the Python API, a <strong>JSON project file through a command line</strong>, or
-      a coding agent &mdash; and it opens an interactive 3D view of a system in your browser. The
-      project is explicit about what it does not need: &ldquo;no compiler, no license server, no GPU
-      requirement, and no account needed.&rdquo; A companion kit package carries eighteen reproducible
-      worked cases.</p>
-      <p class="why"><strong>Why it is for you.</strong> This newsletter has run for seven weeks and has
-      never once had a pick in the field you actually work in, which is a gap in the brief rather than a
-      gap in the world. The reason is structural: serious optical design lives behind commercial
-      licences, and what is free tends to be a research group's paper code. This is neither. The shape
-      that makes it worth your evening is the <strong>JSON project file</strong> &mdash; a system
-      described as data, run from a command, with results and exports written to a directory. That is
-      the shape you build explainers out of: a parameter sweep is a loop, a figure is a render, and the
-      whole thing is scriptable from the same Python you already use for the rest of your work. If you
-      ever want to show somebody what an MZI or a beam expander is actually doing rather than describe
-      it, this is the cheapest route from nothing to a picture you made yourself.</p>
-      <p class="why"><strong>To try it.</strong> On the Mac: <code>python -m pip install os-optics</code>,
-      then <code>os-optics doctor</code> to check the environment. The project's own quick start is four
-      commands &mdash; <code>os-optics catalog sync</code>, then generate a two-lens beam expander example
-      to a <code>project.json</code>, run it, and <code>os-optics view</code> the result in the browser.
-      Python 3.11+ and numpy, scipy, pydantic and shapely. No <code>sudo</code>, nothing piped into a
-      shell, no account, no GPU. Thirty minutes to the 3D view; an evening if you start changing the
-      JSON, which is the point.</p>
-      <p class="risk"><strong>Risk.</strong> MIT, at version 0.14.0. Now the number that should slow you
-      down: <strong>50 stars, 9 forks and 109 open issues</strong> &mdash; more open issues than stars
-      and forks put together. The README explains how to file one but nothing about how the tracker is
-      triaged, so from the outside I cannot tell a busy, honest backlog from a project drowning, and you
-      should look at that list yourself before you depend on a result. It was created
-      <strong>13 October 2026</strong>, 51 days ago, and pushed today, so it is both very new and moving
-      fast. It is <strong>one personal GitHub account</strong> &mdash; no company, lab or institution is
-      named anywhere in the README &mdash; which for physics code means there is no second pair of eyes
-      you can point at. To its credit it publishes a <code>KNOWN_LIMITATIONS</code> and a
-      <code>PHYSICS_SCOPE</code> document and tags results with a validity flag, which is more candour
-      than most simulation code manages; read both as instructions rather than small print. The
-      <code>catalog sync</code> step reaches the network and the README does not say what it contacts.
-      No telemetry is mentioned either way. There is no GUI &mdash; the interface is Python, a CLI and
-      the browser viewer &mdash; and nothing about it is for the iPad.</p>
-      <p class="meta">50 stars &middot; 9 forks &middot; 109 open issues &middot; MIT &middot; created 13 October 2026 (51 days old) &middot; last pushed 3 December 2026</p>
-      <a class="listen" href="https://opensci-optics.com/">The project's site</a><a class="score-link" href="https://github.com/JunLin615/os-optics">On GitHub</a>
+      <p class="work">TabForge</p>
+      <p class="composer">Tablature and notation editor, with scanned-tab import &middot; the Windows PC (experimental on Apple Silicon)</p>
+      <p class="why"><strong>What it is.</strong> A keyboard-driven editor that shows standard notation and
+      tablature together, with a piano roll, audio and MIDI recording, a mixer, built-in effects and plugin
+      hosting for <strong>VST2, VST3 and CLAP</strong>. It opens Guitar Pro files
+      (<code>.gp3</code>&ndash;<code>.gp5</code>, <code>.gpx</code>, <code>.gp</code>) and MIDI, and it
+      <strong>imports tab and notation from PDFs, scans and photographs</strong>. It exports MIDI, ASCII
+      tab, PDF, <strong>MusicXML</strong>, audio and MP4 video. Version 0.9.14, one independent author.</p>
+      <p class="why"><strong>Why it is for you.</strong> Three of your standing wants meet in one program.
+      You want to write guitar music, and you play the lute &mdash; tablature is the native notation for
+      both, and almost nothing open-source edits tab and staff notation side by side. You have asked
+      repeatedly for <strong>handwritten or printed music turned into something machine-readable</strong>;
+      this claims to import notation from a photograph and export MusicXML and MIDI, which is that pipeline
+      in one application rather than three. And the Windows PC is explicitly your music machine, which
+      inverts the usual problem: a Windows-first tool is normally a reason to skip something here, and this
+      is the one place it is an advantage.</p>
+      <p class="why"><strong>To try it.</strong> On the Windows PC: download the signed-nothing installer
+      (<code>TabForge-0.9.14-win-setup.exe</code>) or the portable ZIP from GitHub Releases, and open an
+      existing <code>.gp</code> or MIDI file you already have. The portable ZIP is the better first move
+      &mdash; nothing to uninstall. Half an hour to know whether the editing model suits you. The SoundFont
+      download (~32 MB) is optional and only happens when you click it. Nothing is piped into a shell.</p>
+      <p class="risk"><strong>Risk.</strong> <strong>GPL-3.0-or-later</strong> from 0.9.7 onward (earlier
+      releases were MIT and remain so). <strong>34 stars, 5 forks, no open issues</strong>, created 24
+      September 2026 &mdash; 77 days, clear of the 30-day rule &mdash; and pushed 7 December. Be honest
+      about the numbers: <strong>thirty-four stars is a project almost nobody is using yet</strong>, by one
+      author, at version 0.9.x, and the capability list is unusually long for that, which is itself a thing
+      to be a little careful about. Four specific cautions, all of which it states itself. The Windows
+      download is <strong>not code-signed</strong>, so SmartScreen will warn you. The macOS build is
+      <em>experimental</em>, Apple Silicon only, not notarised, needs <code>xattr -cr</code> in Terminal,
+      and VST3 plugins cannot load on it &mdash; so this is a PC tool and should be treated as one. Plugin
+      crash isolation is explicitly <strong>not</strong> a security sandbox, so load only plugins you trust.
+      And <code>.gp3</code>&ndash;<code>.gp5</code> can be read but only exported as a copy, so do not
+      adopt it as the editor for a file someone else expects back. Data: <strong>no accounts, no telemetry,
+      no analytics</strong>; the only automatic network call is one anonymous daily check of the GitHub
+      releases API, which can be switched off.</p>
+      <p class="meta">GPL-3.0-or-later &middot; 34 stars &middot; 5 forks &middot; created 24 September 2026 &middot; last pushed 7 December 2026</p>
+      <p>
+        <a class="listen" href="https://github.com/cobhc95/TabForge/releases">Releases</a>
+        <a class="score-link" href="https://github.com/cobhc95/TabForge">Repository</a>
+      </p>
       <div class="rate">
         <span class="rate-label">Rate this</span>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-optics&amp;item=junlin615-os-optics&amp;rating=up">&#128077; Loved it</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-optics&amp;item=junlin615-os-optics&amp;rating=mid">&#128578; Good</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-optics&amp;item=junlin615-os-optics&amp;rating=down">&#128078; Not for me</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-notation&amp;item=cobhc95-tabforge&amp;rating=up">&#128077; Loved it</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-notation&amp;item=cobhc95-tabforge&amp;rating=mid">&#128578; Good</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-notation&amp;item=cobhc95-tabforge&amp;rating=down">&#128078; Not for me</a>
       </div>
     </div>
 
     <h2>For your projects</h2>
-    <p class="section-note">For the video pipeline &mdash; the one that records HTML scenes and joins them with ffmpeg. This is a <em>use</em>, not a <em>learn from</em>.</p>
+    <p class="section-note">For the learning games &mdash; and, quietly, for the walkable Roman Colchester. This is a <em>use</em> and a <em>learn from</em> in equal measure.</p>
 
     <div class="piece">
-      <p class="work">FableCut</p>
-      <p class="composer">A browser video editor whose whole timeline is one JSON file &middot; one npx command on the Mac</p>
-      <p class="why"><strong>What it is.</strong> A non-linear video editor that runs in your browser,
-      where the entire project &mdash; every clip, cut, track and effect &mdash; is a single
-      <code>project.json</code>. That one decision is the whole product: a person can edit it in the
-      interface, or by hand, or <strong>an agent can write to it directly</strong>, and a revision
-      counter reconciles the two when both happen at once. It also exposes itself over
-      <strong>MCP</strong> and a REST API with a server-sent-event stream. The project claims zero npm
-      dependencies, binds to <code>127.0.0.1</code>, composites in the browser, and shells out to ffmpeg
-      for export when ffmpeg is on your path.</p>
-      <p class="why"><strong>Why it is for your pipeline.</strong> Your video tooling already records
-      HTML scenes with Playwright and joins them with ffmpeg, which means you have a renderer and a
-      stitcher and no editor in between &mdash; so every change of mind about ordering, trims or timing
-      is a code change. A JSON timeline is exactly the missing middle. Your scenes become clips in a
-      file you can diff and commit; Claude Code can be told to reorder a sequence or retime a cut and
-      then you look at the result rather than re-running a render to find out; and when the agent's
-      version is wrong you fix it in a UI instead of in an argument. The MCP server is a one-line
-      install into Claude Code, so trying it does not mean rebuilding anything you already have &mdash;
-      it sits alongside, reading and writing one file.</p>
-      <p class="why"><strong>To try it.</strong> <code>npx -y fablecut</code>, then open
-      <code>http://localhost:7777</code>. Node 22+ and a Chromium-based browser; ffmpeg on your path is
-      optional but you want it. To wire it into Claude Code the project documents
-      <code>claude mcp add -s user fablecut -- npx -y fablecut mcp</code>. Nothing piped into a shell,
-      no <code>sudo</code>, no account, no key. Twenty-five minutes to import two of your own rendered
-      scenes and have the agent reorder them.</p>
-      <p class="risk"><strong>Risk.</strong> MIT. <strong>841 stars, 118 forks, 6 open issues</strong>,
-      created 6 July 2026 and pushed yesterday &mdash; five months old, and a seven-to-one star-to-fork
-      ratio, which is the healthiest number of any pick this week and the one I actually weigh. Projects
-      live under <code>~/FableCut</code> unless you set <code>FABLECUT_DATA_DIR</code>. The caveats are
-      about what the optional features reach for rather than the editor itself:
-      <strong>background removal downloads a model from a CDN on first use</strong>, transcription pulls
-      down a Whisper model once, and the built-in music and sound-effect search queries Openverse and
-      Freesound &mdash; all avoidable, none of them on by accident, and worth knowing before you point it
-      at anything you would not want leaving the machine. The README states <strong>no telemetry policy
-      either way</strong>, which is an absence rather than a reassurance. And a precision worth keeping:
-      it names Node 22+ and a Chromium browser as its requirements and <strong>never names macOS</strong>
-      &mdash; Mac support is my inference from that, not the project's claim. Not an iPad tool.</p>
-      <p class="meta">841 stars &middot; 118 forks &middot; 6 open issues &middot; MIT &middot; created 6 July 2026 (5 months old) &middot; last pushed 2 December 2026</p>
-      <a class="listen" href="https://fablecut.space">FableCut's own site</a><a class="score-link" href="https://github.com/ronak-create/FableCut">On GitHub</a>
+      <p class="work">Kinema</p>
+      <p class="composer">A finished browser platformer, and the three.js framework under it &middot; a live demo, then <code>npm ci</code> on the Mac</p>
+      <p class="why"><strong>What it is.</strong> A complete third-person 3D platformer that runs in a
+      browser, plus the framework it is built from: a tuned character controller, creatures, portals,
+      vehicles, and &mdash; the part that matters &mdash; an <strong>in-browser level editor</strong>,
+      opened from the game's own main menu. Levels save to browser storage and export as files. It is
+      three.js on WebGPU with a WebGL fallback, Rapier for physics, navcat for navigation, Tone.js for
+      audio, and Vite to build. Its own test tooling is Vitest and <strong>Playwright</strong>.</p>
+      <p class="why"><strong>Why it is for you.</strong> The hardest part of a browser 3D game is never the
+      rendering; it is the hour-by-hour grind of making a character <em>feel</em> right to control, and
+      this hands you that part already tuned, with touch and gamepad input alongside keyboard. For the
+      Nuggets games that is a shortcut straight to the bit children actually judge. For Roman Colchester
+      it is more interesting than a shortcut: a walkable, browser-delivered third-person world with a level
+      editor is structurally the thing that project needs, and the reason that one stalled was never the
+      evidence, it was the engine work. Two more things earn it the slot over a bigger framework. It is a
+      <em>finished small game</em>, so you can read the whole thing. And its stack is already yours
+      &mdash; three.js, Vite, Playwright &mdash; so nothing here is a new tool to learn before you start.</p>
+      <p class="why"><strong>To try it.</strong> Open <strong>kinema-play.vercel.app</strong>, play five
+      minutes, then press <em>Create Level</em> and build something &mdash; that is the whole evaluation
+      and it costs nothing. If it holds up, on the Mac: clone, <code>npm ci</code>, <code>npm run dev</code>,
+      open <code>localhost:5173</code>. Needs Node 20.19+ or 22.12+. <code>npm run build</code> produces a
+      static <code>dist/</code>, which means it ships to GitHub Pages or a Worker with no server at all.
+      Nothing piped into a shell, no <code>sudo</code>.</p>
+      <p class="risk"><strong>Risk.</strong> <strong>MIT</strong>, one named author. <strong>68 stars, 14
+      forks, no open issues</strong>, created 11 February 2026, pushed 3 December &mdash; ten months old,
+      and a five-to-one star-to-fork ratio, which for a game framework is people actually taking copies
+      rather than bookmarking. Smaller than it looks, though: sixty-eight stars is one person's project,
+      and the editor is openly missing moving platforms, doors, ropes, ladders and vehicles, so treat it as
+      a foundation you will extend, not a finished tool. Two platform caveats it states itself: Chrome and
+      Edge are the expected browsers and <strong>Safari falls back to a compatibility renderer</strong>, so
+      the iPad is the one device I would not assume; and its performance figures come from headless
+      Chromium with emulated devices, not real phones &mdash; it says so, and says to test on real hardware.
+      Data: no accounts, no API keys. One thing to know: <strong>Vercel Web Analytics is included when the
+      build runs on Vercel</strong>, which is how the demo is hosted; builds elsewhere do not include it,
+      so your own copy is clean.</p>
+      <p class="meta">MIT &middot; 68 stars &middot; 14 forks &middot; created 11 February 2026 &middot; last pushed 3 December 2026</p>
+      <p>
+        <a class="listen" href="https://kinema-play.vercel.app">Play the demo</a>
+        <a class="score-link" href="https://github.com/2600th/Kinema">Repository</a>
+      </p>
       <div class="rate">
         <span class="rate-label">Rate this</span>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-video&amp;item=ronak-create-fablecut&amp;rating=up">&#128077; Loved it</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-video&amp;item=ronak-create-fablecut&amp;rating=mid">&#128578; Good</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-video&amp;item=ronak-create-fablecut&amp;rating=down">&#128078; Not for me</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-code&amp;item=2600th-kinema&amp;rating=up">&#128077; Loved it</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-code&amp;item=2600th-kinema&amp;rating=mid">&#128578; Good</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-code&amp;item=2600th-kinema&amp;rating=down">&#128078; Not for me</a>
       </div>
     </div>
 
     <h2>A game</h2>
-    <p class="section-note">In a browser, nothing to install, and &mdash; unusually &mdash; it ends.</p>
+    <p class="section-note">Not in a browser this week, and better for it: it is on the iPad from the App Store, and it never touches the network.</p>
 
     <div class="piece">
-      <p class="work">Inkline Town</p>
-      <p class="composer">A town builder drawn in thin 3D line art &middot; a browser tab on the Mac or the phone</p>
-      <p class="why"><strong>What it is.</strong> You are the mayor, for a term of <strong>45, 60 or 90
-      minutes</strong>. You lay roads, put up housing and wire up supply chains, and a hamlet becomes a
-      town becomes a city, or does not. At the end of the term the game stops and gives you a verdict.
-      The whole thing is drawn in pale three-dimensional line art &mdash; buildings and people as thin
-      strokes &mdash; built on PixiJS 3D and the author's own entity-component system. It runs in the
-      browser, saves stay on your device, and the project says it works on a computer or a phone.</p>
-      <p class="why"><strong>Why it is for you.</strong> The fixed term is the feature, and it is rarer
-      than it should be. Almost every building and strategy game is designed to never end, which is
-      precisely what makes them the wrong thing to open after dinner. A game that puts a clock on itself,
-      declares a result and closes is one you can actually play on a weeknight without it costing you
-      the week &mdash; and the planning it asks for, roads and supply and growth under a deadline, is the
-      sort you already enjoy in board and tower games. The line-art rendering is worth a look in its own
-      right if you are still circling three.js: it is a small, legible example of making a browser scene
-      beautiful with almost no texture work.</p>
-      <p class="why"><strong>To try it.</strong> Open <a href="https://inkline.typeonce.games">inkline.typeonce.games</a>
-      and pick a term length. Free, nothing to install, no account, no payment, saves on the device.
-      Pick the <strong>45-minute term first</strong> &mdash; it is a complete game, and you will know
-      inside one whether you want the 90. Running it yourself is <code>pnpm install</code> and
-      <code>pnpm dev</code>; no <code>sudo</code>, nothing piped into a shell.</p>
-      <p class="risk"><strong>Risk.</strong> Apache-2.0, with a NOTICE file that must be preserved and
-      which credits the author; the Typeonce name and logo are explicitly <em>not</em> covered by the
-      licence, so borrow the code and leave the branding. <strong>414 stars, 63 forks</strong>, created
-      <strong>12 October 2026</strong> &mdash; 52 days, so new &mdash; and pushed 30 November. The
-      six-to-one star-to-fork ratio is healthy for a game. No accounts, no keys, nothing to pay, and no
-      telemetry statement in either direction. One honest limitation in my own checking: when I requested
-      the address it served a live page that was still drawing the town, so I can tell you the site is up
-      and I <strong>cannot</strong> tell you I watched a game run. And the project says computer or
-      phone; it <strong>does not say iPad</strong>, so treat the tablet as untested rather than
-      supported.</p>
-      <p class="meta">414 stars &middot; 63 forks &middot; Apache-2.0 &middot; created 12 October 2026 (52 days old) &middot; last pushed 30 November 2026</p>
-      <a class="listen" href="https://inkline.typeonce.games">Play it</a><a class="score-link" href="https://github.com/SandroMaglione/inkline-town">On GitHub</a>
+      <p class="work">Quiet Grid</p>
+      <p class="composer">Twenty-odd calm logic puzzles, fully offline &middot; iPad and iPhone from the App Store; Android from F-Droid or Play</p>
+      <p class="why"><strong>What it is.</strong> A single app holding a lot of puzzles, built natively in
+      Kotlin and Jetpack Compose. The logic list is the interesting part: <strong>Sudoku, Killer Sudoku,
+      Mini Sudoku, Takuzu, Nonogram, Star Battle, Minesweeper, Links, Circuit</strong>, plus word puzzles,
+      two memory tests and some spatial ones. Its own description is "calm" and the badge on the page reads
+      <em>no ads &middot; no tracking</em>. More than a claim: the README states <strong>"Quiet Grid makes
+      no network requests"</strong>, the Android build ships <strong>without the INTERNET permission</strong>,
+      and the App Store privacy label is <em>Data Not Collected</em>.</p>
+      <p class="why"><strong>Why it is for you.</strong> Killer Sudoku and Star Battle in the same app is
+      the <em>Cracking the Cryptic</em> end of the genre, not the newspaper end &mdash; these are the
+      variants you actually solve, rather than another plain 9&times;9 generator. The delivery is what makes
+      it a pick rather than a link: it is the <strong>iPad</strong>, which is the device you pick up in the
+      evening and the one almost nothing in this newsletter can reach, and it is an App Store install
+      rather than a build. And the no-network property is the real luxury. An offline puzzle app cannot
+      nag you, cannot sell you anything, and cannot wait for a connection &mdash; which makes it the rare
+      game that is genuinely fine to hand to a child, on a train, or at the end of a long day.</p>
+      <p class="why"><strong>To try it.</strong> Install it from the App Store on the iPad and open Killer
+      Sudoku. Five minutes. On the Android phone, <strong>F-Droid</strong> is the better route than Play
+      &mdash; F-Droid builds from this source. The only permissions it asks for are notifications (for
+      optional daily reminders, which you can decline) and vibration.</p>
+      <p class="risk"><strong>Risk.</strong> <strong>GPL-3.0.</strong> <strong>57 stars, 3 forks, 4 open
+      issues</strong>, created 5 May 2026 and pushed 8 December &mdash; seven months old, actively worked
+      on. The thin part is the social proof, not the code: three forks and <strong>no maintainer named
+      anywhere on the page</strong>, which is worth knowing for an app you install on a phone rather than
+      open in a tab. Mitigating that, and it matters here more than usual: the privacy claims are
+      <em>structural</em> rather than promised &mdash; an Android build with no INTERNET permission cannot
+      phone home whatever anyone intends, and that is checkable from the source. Two smaller things: a
+      handful of games (N-Back, Hashi, Who Did It?, Matching Pairs) are <strong>Android-only betas</strong>
+      and must be switched on in Settings, so the iPad list is shorter than the full one; and I have not
+      opened the App Store page, so that the listing exists and is current is the README's claim, not
+      mine.</p>
+      <p class="meta">GPL-3.0 &middot; 57 stars &middot; 3 forks &middot; created 5 May 2026 &middot; last pushed 8 December 2026</p>
+      <p>
+        <a class="listen" href="https://github.com/lendl/quiet-grid">Repository and store links</a>
+        <a class="score-link" href="https://github.com/lendl/quiet-grid/releases">Android APK releases</a>
+      </p>
       <div class="rate">
         <span class="rate-label">Rate this</span>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-game&amp;item=sandromaglione-inkline-town&amp;rating=up">&#128077; Loved it</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-game&amp;item=sandromaglione-inkline-town&amp;rating=mid">&#128578; Good</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-03&amp;cat=gh-game&amp;item=sandromaglione-inkline-town&amp;rating=down">&#128078; Not for me</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-game&amp;item=lendl-quiet-grid&amp;rating=up">&#128077; Loved it</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-game&amp;item=lendl-quiet-grid&amp;rating=mid">&#128578; Good</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-10&amp;cat=gh-game&amp;item=lendl-quiet-grid&amp;rating=down">&#128078; Not for me</a>
       </div>
     </div>
 
@@ -363,11 +365,11 @@ code{background:#E6EFEC; padding:0 .25rem; font-size:.9em;}
 
     <table class="table">
       <tr><th>Project</th><th>Why not this week</th></tr>
-      <tr><td><a href="https://github.com/creightonlinza/forever-jukebox">forever-jukebox</a></td><td>A working replacement for the old Infinite Jukebox: it analyses a track locally into beats, segments and sections, serves that through an API, and plays it back with branching playback and visualisations &mdash; plus an installable offline PWA. MIT, 52 stars, 10 forks, created New Year's Day, pushed two days ago. Conceptually the closest thing this week to what you care about in music &mdash; <strong>structure made visible and navigable</strong> &mdash; and it loses only on cost of entry: running it means Python 3.11, npm and ffmpeg, or Docker, and I could not confirm a hosted version (its own domain served a page with nothing but a title). A Saturday project rather than an evening one. Uploads and URL fetching are both off by default, which is the right default.</td></tr>
-      <tr><td><a href="https://github.com/tskovlund/mcp-score">mcp-score</a></td><td>An MCP server that turns a description into real notation &mdash; music21 to MusicXML, with live MuseScore editing. MIT, now <strong>34 stars and 9 forks</strong>, pushed yesterday; it was on this radar on 5 November and has grown steadily since, which is the pattern worth watching. Held back only because FableCut took the agent-tooling slot, and because it still wants Python 3.14+ and a recent MuseScore before it does anything. Next in line if the music and agent slots ever coincide.</td></tr>
-      <tr><td><a href="https://github.com/q3430468220-tech/photonics-layout-cookbook">photonics-layout-cookbook</a></td><td>Learning photonic chip layout with gdsfactory on open foundry PDKs &mdash; microring modulators, MZI meshes, optical I/O. MIT, 46 stars, 8 forks, created 24 October. Exactly the teaching-shaped artefact in your field that you like building, and it loses to OS Optics on one point: its simulation path runs out through <strong>GDS into Ansys Lumerical</strong>, i.e. commercial software you would need a seat of, whereas the pick above needs no licence server at all. Keep it for the layout half, which stands alone.</td></tr>
-      <tr><td><a href="https://github.com/CSCPadova/lytk">lytk</a></td><td>Conversion between <strong>LilyPond, MusicXML, MIDI and ABC</strong> through one shared intermediate representation, from a group at the University of Padova. MIT, pushed 27 November. This is the format-shuffling problem you keep hitting, approached properly rather than pairwise &mdash; and it has <strong>2 stars and 1 fork</strong>, which is too thin to send you to in good conscience. Filed because an academic group maintaining a proper IR is the kind of thing that is either abandoned next year or becomes the thing everyone uses.</td></tr>
-      <tr><td><a href="https://github.com/Dominik-Hagmann/lidar-scanner-ios">lidar-scanner-ios</a></td><td>Free, fully on-device LiDAR scanning on an iPhone or iPad &mdash; point clouds, meshes and Gaussian splats, aimed at fast field documentation. MIT, created September, pushed 16 November. Roman Colchester is the obvious use and the iPad is the obvious device, which is why it is here at all; <strong>6 stars and 3 forks</strong> is why it is a pointer and not a pick. A pointer with a real author behind it, though: it is written as archaeological field tooling, not as a demo.</td></tr>
+      <tr><td><a href="https://github.com/paiheulevrai/Choochootracker">ChooChooTracker</a></td><td>A multi-engine music tracker that runs on open handheld consoles, Android, desktop <em>and</em> in a browser, with synth, drum, sampling, chip, FM and SoundFont engines, including ports of Mutable Instruments' Braids, Plaits and Clouds. MIT, 81 stars, 12 forks, created 9 August, pushed yesterday. I read the README specifically to check the console question and it is clean &mdash; the targets are ArkOS, Knulli, PortMaster, Miyoo and similar <strong>open</strong> handheld systems, not commercial console firmware. It stays on the radar for two honest reasons: it labels itself <strong>Alpha, &ldquo;occasional bugs and crashes may occur&rdquo;</strong>, and the MIT licence explicitly does <em>not</em> cover the bundled Ableton Link, which needs separate authorisation. A tracker that runs on a phone is a genuinely appealing way to write away from a desk; I would wait for beta.</td></tr>
+      <tr><td><a href="https://github.com/MaxAlyokhin/binary-synth">binary-synth</a></td><td>Audio synthesis from the raw bytes of <em>any</em> file &mdash; sonification in its purest form, in a browser. MIT, 136 stars, 10 forks, no open issues, pushed 2 December. Sonification is on your list and this is the shortest possible route to hearing it; the reason it is a pointer rather than a pick is age &mdash; created August 2023, so it is three years of steady work, not a find. Worth ten minutes with a file you know well.</td></tr>
+      <tr><td><a href="https://github.com/libraz/midi-sketch-bach">midi-sketch-bach</a></td><td>A <strong>rule-based</strong> Bach generator &mdash; fugues, chorale preludes, passacaglias, grounded in species counterpoint, written in C++17 and compiled to WebAssembly, emitting MIDI. Not a model: rules. That is the version of generative music you would actually respect, and it sits precisely where your Bach, counterpoint and MIDI-from-Python interests meet. AGPL-3.0, and <strong>5 stars with 1 fork</strong>, last pushed 16 November &mdash; far too thin to send you to in good conscience, and recorded here because it is the most interesting thing I found all week that I could not pick.</td></tr>
+      <tr><td><a href="https://github.com/kunukn/singing-experience">singing-experience</a></td><td>A real-time vocal pitch detector and do-re-mi singing game: free, offline, private, in a browser. 0BSD &mdash; about as permissive as a licence gets &mdash; pushed yesterday. Obvious use with the children and it would run on the iPad. <strong>14 stars, 4 forks</strong> is why it is a row and not a pick.</td></tr>
+      <tr><td><a href="https://github.com/tiwe0/GeoChat">GeoChat</a></td><td>A canvas-first geometry workbench: describe a construction in words, a model writes GeoGebra commands, the figure appears. Apache-2.0, 136 stars, <strong>41 forks</strong> &mdash; the healthiest fork ratio of anything I looked at this week &mdash; and hosted. Two things kept it off the list, and both are your stated dislikes rather than my judgement: you must <strong>supply your own paid API keys</strong> for Claude, ChatGPT or DeepSeek, so the interesting part needs an account; and the author's own README says, struck through, that he lost the capacity to maintain it after taking a demanding job. The README is largely in Chinese.</td></tr>
     </table>
 
     <h2>What I left out, and why</h2>
@@ -375,72 +377,78 @@ code{background:#E6EFEC; padding:0 .25rem; font-size:.9em;}
 
     <div class="thin">
       <ul class="plain">
-        <li><strong>A 485-star gallery of browser three.js games, on rule 3.</strong> A company's
-        playground of about sixty playable WebGL experiences with MIT source, which looked like the game
-        pick for most of the morning. Two things ended it: the roster includes browser remakes of named
-        commercial games, which is the clone rule however good the code is, and the runtime assets load
-        from the company's own CDN and are <strong>not</strong> covered by the MIT licence on the source
-        &mdash; so &ldquo;open source&rdquo; describes less of it than it first appears.</li>
-        <li><strong>The stealth browsers, for the third week running.</strong> Searching
-        <code>playwright</code> still returns, at the very top, drop-in replacements advertised on
-        defeating bot detection &mdash; 35,301 stars, 12,594 and 2,594 this morning. Rule 3 rules out
-        evasion tooling and it is not a close call. Recording it again because they will keep topping
-        that search and it is worth knowing why they never appear here.</li>
-        <li><strong>Static recompilations of commercial games.</strong> The top result for
-        <code>topic:game</code> was a native PC port of a current Nintendo title at 8,706 stars, with a
-        Killzone port and two Lord of the Rings tie-ins close behind. All MIT, all requiring you to bring
-        your own copy of a commercial game. Rule 3 names ports and emulation layers explicitly.</li>
-        <li><strong>The agent skill packs, again.</strong> An ffmpeg &ldquo;skill&rdquo; at 13,763 stars,
-        a motion-graphics skill set at 2,561, a Godot one at 7,486. These are prompt and instruction
-        collections rather than software, which is a kind of thing you have said you do not want, and the
-        star velocity trips rule 6 on top.</li>
-        <li><strong>Local AI music generators, including one I said in October I would revisit.</strong>
-        A text-to-music studio at 253 stars and 35 forks was held over in October for being too new; it
-        is old enough now and it is still not the pick, because what it does &mdash; a prompt in, a
-        finished track out &mdash; is the slop you have said you dislike, and nothing about it helps you
-        write anything. A 2,726-star GPU song generator went the same way. Toaster won the music slot by
-        doing the opposite: it listens and shows you its working.</li>
-        <li><strong>Photography, by your own ratings.</strong> Second week running. The only rating
-        photography has ever had here is a thumbs-down, so the searches were not run and the slot went to
-        optical design instead. One thumbs-up on a photography pick brings the area straight back.</li>
-        <li><strong>The licence re-checks, week seven.</strong> <strong>abcjs</strong> &mdash; still
-        <code>NOASSERTION</code>, unchanged since 18 November, and still the one whose licence would
+        <li><strong>Optical design, after one week &mdash; because you rated it down.</strong> Last week's
+        issue made a point of optics being the one corner of your range that had never had a pick. It now
+        has exactly one rating and it is a thumbs-down. So the searches were not run again this week and
+        the slot went to music. That is the rating links doing precisely what they are for, and it is worth
+        saying plainly: one thumbs-up would bring it straight back.</li>
+        <li><strong>Photography, for the third week.</strong> Still one rating, still a thumbs-down. Not
+        searched.</li>
+        <li><strong>The whole <code>claude-code</code> search, on rule 6.</strong> This is worth
+        recording because of the scale. The top eight results this morning carried
+        <strong>494,932, 320,351, 269,730, 207,986, 170,094, 161,782, 160,216 and 159,167 stars</strong>
+        &mdash; agent harnesses, bot fleets and &ldquo;skills&rdquo; collections, several of them created
+        this year. Counts at that size on repositories that young cannot be told apart from bought ones,
+        which is exactly what rule 6 exists for, and it means the single search that sounds most relevant
+        to how you work is the least usable one in the list. Nothing from it was considered.</li>
+        <li><strong>The long-video-to-shorts generators.</strong> An &ldquo;open-source OpusClip
+        alternative&rdquo; at 23,620 stars, another at 10,399, a third at 6,758 &mdash; all MIT, all the
+        same shape: a long video in, a vertical clip with auto-subtitles out. Your YouTube plans make these
+        look on-topic and they are the slop you have said you dislike; nothing in them helps you decide
+        what to cut.</li>
+        <li><strong>Agent skill packs, again, and bigger.</strong> An ffmpeg &ldquo;skill&rdquo; at
+        <strong>15,545 stars</strong>, a Blender one at 5,501, a motion-graphics set at 2,861 &mdash; all
+        MIT, all collections of prompts and instructions rather than software. Rule 6 on the velocity, plus
+        you have said you do not want prompt packs. Mentioned once more only because they now dominate the
+        <code>manim</code>, <code>ffmpeg</code>, <code>godot</code> and <code>kicad</code> searches
+        between them, which is a real cost to this newsletter.</li>
+        <li><strong>The no-licence puzzle-trainer cluster, still there.</strong> The same shape as in
+        November: &ldquo;Best Open Source &hellip; 2026&rdquo; in the description, 44 to 57 stars,
+        <strong>zero forks</strong>, no licence, across unrelated accounts &mdash; this week a sight-reading
+        trainer, a backing-track trainer and two more Sudoku solvers. Rules 2 and 6, and a useful reminder
+        of what a bought star count looks like next to a real one.</li>
+        <li><strong>A browser 3D architecture tool at 26,124 stars.</strong> Scan-to-BIM, agent-friendly,
+        MIT, 3,259 forks &mdash; genuinely Roman-Colchester-shaped, and left out because a 26,000-star
+        architecture suite is a fortnight's evaluation, not a weekend, and Kinema does the walkable-world
+        part in a form you can read in an evening. Filed for a week when the projects slot wants something
+        large.</li>
+        <li><strong>The licence re-checks, week eight.</strong> <strong>abcjs</strong> &mdash; still
+        <code>NOASSERTION</code>, pushed 7 December, 2,382 stars, and still the one whose licence would
         matter most to you. <strong>dolce</strong> (score recognition, reads and writes ABC and MusicXML)
-        &mdash; still none, pushed today. <strong>facet</strong> (local photo scoring, now 418 stars)
-        &mdash; still none, pushed today. <strong>ori-studio</strong> (origami design and validation)
-        &mdash; still none, pushed today. <strong>velxio</strong> (browser Arduino and ESP32 emulator,
-        now 4,164 stars) &mdash; still none. Five active projects, seven weeks, no licences. Rule 2
-        remains the most expensive rule in this newsletter.</li>
-        <li><strong>Everything created in the last 30 days.</strong> (Rule 1.) Three of this week's five
-        are between 48 and 52 days old, which is the right side of the line and not far from it; each
-        says so in its own Risk line rather than here.</li>
+        &mdash; still none, now 120 stars. <strong>facet</strong> (local photo scoring) &mdash; still none,
+        now 436 stars. <strong>ori-studio</strong> (origami design and validation, which answers a live
+        question of yours) &mdash; still none, pushed today, <strong>82 open issues</strong>.
+        <strong>velxio</strong> (browser Arduino and ESP32 emulator) &mdash; still none, now 4,391 stars.
+        Eight weeks, five active projects, no licences between them.</li>
+        <li><strong>Everything created in the last 30 days.</strong> (Rule 1.) Nothing this week was close
+        to the line: the youngest pick is 66 days old and the oldest is openDAW at nearly two years. A
+        quieter week for brand-new repositories than November was.</li>
       </ul>
     </div>
 
     <div class="aside">
       <span class="label">A note on the method</span>
-      Twenty-eight topic searches this week, deliberately rotated away from last week's:
-      MusicXML, LilyPond, web audio, generative music, ABC notation, music notation, sheet music,
-      music analysis and sonification; Obsidian plugins, Manim, Google Apps Script, Playwright,
-      ffmpeg, Godot and three.js; browser, puzzle, word, logic, board, roguelike, tower-defence,
-      strategy and educational games; and photonics, archaeology, origami, gardening and physics
-      simulation &mdash; plus one <code>repo:owner/name</code> search per finalist to confirm its
-      licence, forks and dates. Unchanged for a fifth week: the <code>gh</code> command line reaches
-      GitHub's search API, the MCP search tools were again absent from this morning's toolset, and
-      <code>repos/{owner}/{repo}</code> is still refused for anyone else's repository. READMEs came
-      from <code>raw.githubusercontent.com</code>.
+      Forty topic searches, rotated away from last week's: MIDI, music theory, synthesizer, piano, music,
+      music education, sight-reading, ear training, harmony, counterpoint, composition, DAW, tracker,
+      chiptune, notation, score, music21 and audio visualisation; educational games, browser games,
+      phonics, maths education, Manim and simulation; Obsidian plugins, MCP servers, Claude Code, Godot,
+      three.js, PWAs, Google Apps Script, video editing, KiCad, ESP32 and electronics; and Sudoku, LiDAR,
+      archaeology, OpenStreetMap and geometry &mdash; plus fifteen <code>repo:owner/name</code> searches
+      to confirm each finalist's and each re-checked project's licence, forks, issues and dates. Unchanged for a sixth week: the <code>gh</code> command line reaches GitHub's search API, the
+      MCP search tools were again absent from this morning's toolset, and
+      <code>repos/{owner}/{repo}</code> is still refused for anyone else's repository, so contributor
+      lists and release histories are not available and the Risk lines lean on forks, open issues and push
+      dates instead. READMEs came from <code>raw.githubusercontent.com</code>.
     </div>
 
     <div class="aside">
       <span class="label">How I checked each pick</span>
-      Age, licence, who owns it, forks against stars, how recently it was committed to,
-      and a read of the README for warning signs (installs that pipe a script
-      into your shell, accounts, telemetry, subscriptions, platforms it never claims to
-      support). Stars came last, because they are the easiest number to fake.
-      Each project's own site was requested to check it loads &mdash; which this week confirmed
-      Toaster's demo really does run without a microphone or an account, and also found that the
-      jukebox project's domain serves nothing but a title, which is why it is on the radar and not a
-      pick. Nothing was cloned, downloaded or run.
+      Age, licence, who owns it, forks against stars, how recently it was pushed, and a full read of the
+      README for warning signs (installs that pipe a script into your shell, accounts, telemetry,
+      subscriptions, platforms it never claims to support). Stars came last, because they are the easiest
+      number to fake. Each hosted address was requested and answered &mdash; openDAW, Yara Reads and the
+      Kinema demo all return a page, and that is the entire claim: each is a JavaScript application, so
+      what loads after that is something you will see before I do. Nothing was cloned, downloaded or run.
     </div>
 
     <div class="feedback">

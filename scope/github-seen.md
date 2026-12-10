@@ -51,6 +51,12 @@ append each pick** (owner/name, date of the issue) and commit it with the issue.
 - ronak-create/FableCut — 3.12.26
 - SandroMaglione/inkline-town — 3.12.26
 
+- andremichelle/openDAW — 10.12.26 (AGPL-3.0; browser DAW, hosted prototype at opendaw.studio)
+- finereli/yarareads — 10.12.26 (MIT code, stories CC BY 4.0; first pick in the teaching-children area)
+- cobhc95/TabForge — 10.12.26 (GPL-3.0 from 0.9.7, MIT to 0.9.6; Windows-first tab/notation editor)
+- 2600th/Kinema — 10.12.26 (MIT; three.js browser platformer + framework and in-browser level editor)
+- lendl/quiet-grid — 10.12.26 (GPL-3.0; offline logic-puzzle app, App Store + F-Droid)
+
 ## On the radar (mentioned, not a pick: may be picked later)
 - hi-godot/godot-ai — 18.10.26
 - leemysw/yovoice — 18.10.26 (too new then; revisit after mid-November)
@@ -203,3 +209,55 @@ All reported `NOASSERTION` on the date shown. Check again before dismissing.
 - ncoevoet/facet — still NOASSERTION, pushed 3.12.26, now 418 stars.
 - zacharyfmarion/ori-studio — still NOASSERTION, pushed 3.12.26, 40 stars.
 - davidmonterocrespo24/velxio — still NOASSERTION, pushed 2.12.26, now 4,164 stars.
+
+## On the radar, 10.12.26 (mentioned, not a pick)
+- paiheulevrai/Choochootracker — 10.12.26 (MIT, 81★/12f, created 9.8.26, multiengine tracker for OPEN handhelds
+  — ArkOS/Knulli/PortMaster/Miyoo — plus Android, desktop and a browser build at choochootracker.pages.dev/play/.
+  README read specifically to clear the rule 3 console question: no commercial firmware needed. Held back because
+  it self-labels Alpha with crash warnings, and the MIT licence explicitly does NOT cover the bundled Ableton Link.
+  Revisit at beta.)
+- MaxAlyokhin/binary-synth — 10.12.26 (MIT, 136★/10f, browser sonification from any file's raw bytes; created
+  Aug 2023 so a pointer not a find.)
+- libraz/midi-sketch-bach — 10.12.26 (AGPL-3.0, 5★/1f, RULE-BASED Bach fugue/chorale/passacaglia MIDI generator,
+  C++17 + WASM, species counterpoint. The best interest fit of the week and far too thin to pick.)
+- kunukn/singing-experience — 10.12.26 (0BSD, 14★/4f, offline browser vocal pitch detector + do-re-mi singing
+  game; iPad-reachable, too thin.)
+- tiwe0/GeoChat — 10.12.26 (Apache-2.0, 136★/41f, GeoGebra constructions from natural language. Healthiest fork
+  ratio seen this week; left out because you must supply your own paid LLM API keys AND the author's README says,
+  struck through, that he lost the capacity to maintain it. README largely in Chinese.)
+
+## Rejected for a safety rule or star pattern, 10.12.26
+- The entire `topic:claude-code` search — top eight at 494,932★ / 320,351★ / 269,730★ / 207,986★ / 170,094★ /
+  161,782★ / 160,216★ / 159,167★ (morluto/rea, affaan-m/ECC, NousResearch/hermes-agent, DietrichGebert/ponytail,
+  stablyai/orca, nextlevelbuilder/ui-ux-pro-max-skill, farion1231/cc-switch, Graphify-Labs/graphify). Rule 6:
+  counts that size on repos that young are indistinguishable from bought. The most on-topic-sounding search is
+  the least usable one.
+- Agent skill/prompt packs, now dominating four topic searches: kajisho5/ffmpeg-skill (15,545★, via
+  topic:video-editing), EL4CTEO/blender-skills (5,501★, via topic:godot), iart-ai/motion-skills (2,861★, via
+  topic:manim), Oldcircle/geo-sleuth (8,387★, via topic:openstreetmap), owoevan-dev/music-skill (343★),
+  iart-ai/manim-skills, the0cp/beatflow-skill, leodavincs/kalem (NOASSERTION). Rule 6 + stated dislike.
+- Long-video-to-shorts generators: zhouxiaoka/autoclip (23,620★), mutonby/openshorts (10,399★),
+  Anil-matcha/AI-Youtube-Shorts-Generator (6,758★) — all MIT, all prompt-in/clip-out. The slop he dislikes.
+- pascalorg/editor (26,124★/3,259f, MIT) — browser-first 3D architecture / scan-to-BIM, agent-friendly. Genuinely
+  Roman-Colchester-shaped and NOT rejected on a rule: a 26k-star suite is a fortnight's evaluation, not a weekend,
+  and Kinema did the walkable-world part readably. Keep for a week when the projects slot wants something large.
+- The no-licence trainer cluster, still running: AdhiNarayananS2006/tempo-or-die (54★/0f),
+  NaashQ/backing-trainer-studio (56★/0f), nosejaja500/HoDoKu-Enhanced-Edition (57★/0f),
+  efeunal-cpu/HoDoKu-Reference-Vault (56★/0f), christianqWP/sudoku-mind-matrix (55★/0f),
+  timeparadox199-droid/matrix-solver-lab (56★/0f), Stan19/MuseProgress (15★/0f). Rules 2 and 6.
+- joakimeriksson/fm1-emu (379★/94f, MIT) — third appearance. Still needs the manufacturer's own firmware
+  (rule 3 grey area). Unchanged answer.
+- scizerss/keylight-piano (33★/10f) — NOASSERTION. Light-up-keyboard piano teacher for Mac and Windows; rule 2.
+
+## Licence re-checks, 10.12.26 (all still NOASSERTION / none) — week eight
+- paulrosen/abcjs — still NOASSERTION, pushed 7.12.26, 2,382★/385f. Still the one that matters most.
+- lodebar2026/dolce — still NOASSERTION (8th week), now 120★/32f.
+- ncoevoet/facet — still NOASSERTION, pushed 9.12.26, now 436★/43f.
+- zacharyfmarion/ori-studio — still NOASSERTION, pushed 10.12.26, 41★/7f and 82 open issues.
+- davidmonterocrespo24/velxio — still NOASSERTION, pushed 10.12.26, now 4,391★/498f.
+
+## Ratings read at 10.12.26 (drove this week's emphasis)
+- gh-music 4/2/1 (best area) → two slots this week. gh-game 2/2/0 and gh-video 2/1/0 positive. gh-vault 1/1/0.
+- gh-origami 0/1/0 shrug. **gh-photo 0/0/1** and **gh-optics 0/0/1** → neither area searched this week; last
+  week's first-ever optics pick (JunLin615/os-optics) was rated down, so the experiment was not repeated.
+- New categories introduced this week: gh-teaching, gh-notation, gh-code.
