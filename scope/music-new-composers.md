@@ -18,3 +18,4 @@ issues and Andrew's taste note.)
 | Andrea Tarrodi | 1981 | Sweden | 2026-11-21 | New music |
 | Tõnu Kõrvits | 1969 | Estonia | 2026-11-28 | New music |
 | Mihkel Kerem | 1981 | Estonia/UK | 2026-12-05 | New music |
+| Rihards Dubra | 1964 | Latvia | 2026-12-12 | New music |

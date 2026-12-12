@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-12",
  "playlists": [
   {
    "id": "before-1900",
@@ -376,7 +376,71 @@
    "id": "added-weekly",
    "title": "Added week by week",
    "blurb": "New finds from each Saturday's Music Weekly, up to Boxing Day.",
-   "tracks": []
+   "tracks": [
+    {
+     "v": "gGhCcddI2iY",
+     "composer": "Kodály",
+     "work": "Adventi ének ('Veni, veni Emmanuel')",
+     "who": "Brussels Chamber Choir",
+     "note": "Four minutes. Bartók's collaborator harmonising the Advent plainsong without flattening its mode."
+    },
+    {
+     "v": "oYkxJIF2HXA",
+     "composer": "Cornelius",
+     "work": "Weihnachtslieder, Op. 8",
+     "who": "Olaf Bär",
+     "note": "Six Christmas songs to his own poems, 1856-70. The nearest thing to a Schumann Christmas cycle."
+    },
+    {
+     "v": "-lvtNNRD-sM",
+     "composer": "Respighi",
+     "work": "Lauda per la Natività del Signore, P. 166",
+     "who": "NPO Klassiek",
+     "note": "1930, on a Jacopone da Todi lauda. Six wind players, triangle and two pianos: not one string."
+    },
+    {
+     "v": "2z3DodS6VZg",
+     "composer": "Rheinberger",
+     "work": "Der Stern von Bethlehem, Op. 164",
+     "who": "score video",
+     "note": "A nine-movement Christmas cantata from 1890 that has essentially vanished. Brahms's decade, joins on show."
+    },
+    {
+     "v": "vDfg2g76Sj0",
+     "composer": "Distler",
+     "work": "Kleine Adventsmusik, Op. 4",
+     "who": "University of Toledo Choirs",
+     "note": "1931, choir with flute, oboe and strings. The friendliest way into Distler."
+    },
+    {
+     "v": "j3OgbqQvd9g",
+     "composer": "Distler",
+     "work": "Die Weihnachtsgeschichte, Op. 10",
+     "who": "Hugo Distler Vokalensemble",
+     "note": "1933. The Christmas story for unaccompanied choir, built as variations on 'Es ist ein Ros entsprungen'."
+    },
+    {
+     "v": "Gug-17mfLG0",
+     "composer": "Rihards Dubra",
+     "work": "O Radix Jesse",
+     "who": "Calton Consort",
+     "note": "2012. Two minutes on the third Advent 'O' antiphon, by a Latvian who writes only sacred music."
+    },
+    {
+     "v": "mntN69hg1hs",
+     "composer": "Rihards Dubra",
+     "work": "Hodie Christus natus est",
+     "who": "Staņislava Broka Daugavpils Mūzikas vidusskola",
+     "note": "The Christmas Day text, diatonic and busier in the lines than Pärt ever is."
+    },
+    {
+     "v": "AQKbOcxp6Pk",
+     "composer": "Rihards Dubra",
+     "work": "Oratorio in Natali Gaudio",
+     "who": "St James's Cathedral, Riga",
+     "note": "An hour-long 21st-century Christmas oratorio. Nothing of it reaches UK radio."
+    }
+   ]
   }
  ]
 }
