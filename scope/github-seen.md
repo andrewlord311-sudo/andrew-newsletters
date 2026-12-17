@@ -57,6 +57,12 @@ append each pick** (owner/name, date of the issue) and commit it with the issue.
 - 2600th/Kinema — 10.12.26 (MIT; three.js browser platformer + framework and in-browser level editor)
 - lendl/quiet-grid — 10.12.26 (GPL-3.0; offline logic-puzzle app, App Store + F-Droid)
 
+- kobimusic/copisteria — 17.12.26 (Apache-2.0 code, model weights unlicensed on the model cards; OMR with an evidence model, second OMR pick after homr 22.10.26; was on the radar 19.11.26 at 25★/4f, now 52★/12f)
+- shinshin86/mesh-avatar-studio — 17.12.26 (MIT; sample character Miko under her own usage guidelines, not MIT. Agent-built 2D mesh avatar + local editor + browser Player)
+- chuma-beep/mathua — 17.12.26 (MIT code, lesson content CC BY-NC-SA 4.0 / CC BY-NC 4.0; mastery gating + FSRS-6, hosted at mathua.com)
+- HUANGCHIHHUNGLeo/claude-real-video — 17.12.26 (MIT; was on the radar 22.10.26, promoted to the projects pick — keyframes + transcript so the agent can see its own video output. Paid "crv Pro" $19 add-on exists; free tool does the extraction)
+- librehold-game/librehold — 17.12.26 (AGPL-3.0 code with extra terms, artwork NOT open, fonts SIL OFL 1.1; browser village strategy, one-hour instant games, no sign-up, self-labels alpha)
+
 ## On the radar (mentioned, not a pick: may be picked later)
 - hi-godot/godot-ai — 18.10.26
 - leemysw/yovoice — 18.10.26 (too new then; revisit after mid-November)
@@ -261,3 +267,43 @@ All reported `NOASSERTION` on the date shown. Check again before dismissing.
 - gh-origami 0/1/0 shrug. **gh-photo 0/0/1** and **gh-optics 0/0/1** → neither area searched this week; last
   week's first-ever optics pick (JunLin615/os-optics) was rated down, so the experiment was not repeated.
 - New categories introduced this week: gh-teaching, gh-notation, gh-code.
+
+## On the radar, 17.12.26 (mentioned, not a pick)
+- micooz/ossia — 17.12.26 (GPL-3.0, 41★/9f, created 10.11.26 so 37 days — only just past rule 1. Agent-driven
+  music notation over LilyPond; exactly the right idea, far too thin to send him to. Revisit in a month.)
+- atlas-vtt/atlas-vtt — 17.12.26 (AGPL-3.0, 795★/118f, virtual tabletop INSIDE Obsidian: battle maps, tokens,
+  fog of war, separate player view. Healthy 6:1 fork ratio but 266 open issues on a three-month-old plugin,
+  and it is built for role-playing rather than the map work he would want.)
+- StarKnightt/jungle-trail — 17.12.26 (MIT, 327★/53f, first-person procedural three.js jungle, zero external
+  art assets — every texture, mesh and sound generated in code. A technical demo more than a game, and the
+  same author already supplied operation-ironhold 19.10.26.)
+- lolitemaultes/Gridline — 17.12.26 (GPL-3.0, 311★/16f, grid-based music workstation. 19:1 fork ratio, and
+  openDAW took the music/DAW slot only last week.)
+
+## Rejected for a safety rule or star pattern, 17.12.26
+- valentderah/totk-pc-recomp (9,227★, MIT), rust-alert/ra2.exe (342★, Apache-2.0), Jared-woodruff/TA-Reborn
+  (47★, GPL-3.0), playopenz/OpenZ (430★, GPL-3.0), IllegalCreed/type-pal, huangkaoya/ts-redalert2 — static
+  recompilations, clean-room re-implementations and fan remakes of commercial games. Rule 3, every week.
+- h4ckf0r0day/obscura (41,617★), lexmount/moli (25,202★), oss-invisible/playwright (2,622★) — stealth
+  browsers sold on passing bot detection. Rule 3 (evasion), fourth week at the top of `topic:playwright`.
+  Named for the last time; they are a permanent fixture of that search.
+- kajisho5/ffmpeg-skill (17,284★), juliobsz/skills (2,006★), owoevan-dev/music-skill (467★),
+  ZSeven-W/dsh-game-studio (1,253★) — prompt/skill packs rather than software. Rule 6 + stated dislike.
+- hypit-ai/hypit (33,087★, NOASSERTION — also rule 2), JuneYaooo/rea-video (19,683★),
+  haziqahmedqasmi/PeakCut (2,345★) — clone-a-viral-video / long-video-to-shorts tier. The slop he dislikes.
+- img2threejs/img2threejs (23,324★) and bilawalsidhu/gods-eye-view (69,511★, NOASSERTION) — surfaced by
+  `topic:webgl`; the first is an agent skill in substance, the second has no licence. Rules 6 and 2.
+
+## Licence re-checks, 17.12.26 (all still NOASSERTION / none) — week nine
+- paulrosen/abcjs — still NOASSERTION, pushed 14.12.26, 2,382★/388f. Still the one that matters most.
+- lodebar2026/dolce — still NOASSERTION (9th week), 132★/35f, pushed 15.12.26.
+- ncoevoet/facet — still NOASSERTION, pushed 16.12.26, now 451★/43f.
+- zacharyfmarion/ori-studio — still NOASSERTION, pushed 17.12.26, 44★/7f.
+- davidmonterocrespo24/velxio — still NOASSERTION, pushed 14.12.26, now 4,542★/521f.
+
+## Ratings read at 17.12.26 (drove this week's emphasis)
+- No new ratings since the 3.12.26 rows: the 10.12.26 picks are all still unrated, so emphasis carried over.
+- gh-music 4/2/1 still the best area → kept one slot (not two: last week already took two).
+- gh-game 2/2/0, gh-video 2/1/0, gh-vault 1/1/0 all positive. gh-video took two slots this week (the cap).
+- **gh-photo 0/0/1** (4th week unsearched) and **gh-optics 0/0/1** (2nd week unsearched).
+- gh-teaching used for the second time (introduced 10.12.26, still unrated).
