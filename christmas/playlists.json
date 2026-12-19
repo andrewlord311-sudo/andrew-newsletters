@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "playlists": [
   {
    "id": "before-1900",
@@ -439,6 +439,62 @@
      "work": "Oratorio in Natali Gaudio",
      "who": "St James's Cathedral, Riga",
      "note": "An hour-long 21st-century Christmas oratorio. Nothing of it reaches UK radio."
+    },
+    {
+     "v": "RT0siKpTzas",
+     "composer": "Coleridge-Taylor",
+     "work": "Christmas Overture (The Forest of Wild Thyme, Op. 74)",
+     "who": "BBC Concert Orchestra",
+     "note": "Six minutes of Edwardian carol-overture, orchestrated by Sydney Baynes and published after his death."
+    },
+    {
+     "v": "C7_h3RsI3WA",
+     "composer": "Reger",
+     "work": "Weihnachten, Op. 145 no. 3",
+     "who": "James Garratt",
+     "note": "Three carols at once by the end — 'Es kommt ein Schiff', 'Vom Himmel hoch' and 'Stille Nacht' — in full late-Romantic organ harmony."
+    },
+    {
+     "v": "BrpYPPvaYWY",
+     "composer": "Dupré",
+     "work": "Variations sur un Noël, Op. 20",
+     "who": "David Enlow",
+     "note": "Ten variations on 'Noël nouvelet', improvised in 1922 and then written down. A masterclass in variation technique."
+    },
+    {
+     "v": "hFhoFZ1iRpA",
+     "composer": "Charpentier",
+     "work": "Messe de minuit pour Noël, H.9",
+     "who": "Les Arts Florissants",
+     "note": "A Mass Ordinary built on ten French popular carols — a Kyrie on 'Joseph est bien marié'."
+    },
+    {
+     "v": "VkDYXkLjJXM",
+     "composer": "Schütz",
+     "work": "Weihnachtshistorie, SWV 435",
+     "who": "Dresdner Kammerchor, Hans-Christoph Rademann",
+     "note": "1664. The Christmas story as eight 'intermedia', each scored differently — the model Distler went back to."
+    },
+    {
+     "v": "zMSVoTtILgk",
+     "composer": "Margaret Bonds",
+     "work": "The Ballad of the Brown King",
+     "who": "Ars Choralis, Woodstock NY",
+     "note": "A 1954 Christmas cantata on a Langston Hughes text about Balthazar, the African king."
+    },
+    {
+     "v": "VjQdVfKz9L4",
+     "composer": "David Bednall",
+     "work": "Chorale Prelude on 'In dulci jubilo'",
+     "who": "",
+     "note": "Three minutes; the 21st-century answer to Bach's BWV 608 on the same tune."
+    },
+    {
+     "v": "i6VCCYBBtIM",
+     "composer": "David Bednall",
+     "work": "Welcome All Wonders: In the Beginning",
+     "who": "Choir of The Queen's College, Oxford",
+     "note": "Opening movement of his 2011 Christmas cantata, written for the choir that recorded it."
     }
    ]
   }

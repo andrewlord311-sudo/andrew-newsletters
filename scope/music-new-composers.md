@@ -19,3 +19,4 @@ issues and Andrew's taste note.)
 | Tõnu Kõrvits | 1969 | Estonia | 2026-11-28 | New music |
 | Mihkel Kerem | 1981 | Estonia/UK | 2026-12-05 | New music |
 | Rihards Dubra | 1964 | Latvia | 2026-12-12 | New music |
+| David Bednall | 1979 | UK | 2026-12-19 | New music |
