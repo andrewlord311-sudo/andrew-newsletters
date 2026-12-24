@@ -89,302 +89,281 @@ code{background:#E6EFEC; padding:0 .25rem; font-size:.9em;}
   <div class="masthead">
     <p class="kicker">GitHub Weekly</p>
     <h1>Things worth trying</h1>
-    <p class="issue">Week of 17 December 2026</p>
+    <p class="issue">Week of 24 December 2026</p>
   </div>
 
   <div class="body">
 
-    <p class="lede">No new ratings have arrived since the 3 December issue, so last week's picks are still
-    unrated and this week is steered by the same signal as last: <strong>music is the best-rated area</strong>
-    and keeps a slot, <strong>photography and optical design are each sitting on a single thumbs-down</strong>
-    and were not searched for a fourth and second week respectively. What changed is the shape of the issue.
-    Last week took two music slots; this week takes one, and spends the rest on three things that have never
-    had a pick in this form: <strong>a scanner that reads printed sheet music and hands you MusicXML</strong>,
-    an avatar rig for the YouTube plans that is built by a coding agent and then edited by hand, and a maths
-    engine that refuses to let a learner advance until the prerequisite is actually mastered. The projects
-    slot goes to the piece your video pipeline has been missing &mdash; a way for the agent that builds a
-    video to actually look at it afterwards. The game is one hour in a browser tab with no sign-up. Nothing
-    was downloaded or run: every claim below is what a project says about itself, weighed against forks, open
-    issues and when it was last pushed, and the two web addresses that were requested answered, which tells
-    you they are live and nothing more.</p>
+    <p class="lede">Christmas Eve, so this is a short-evenings issue: two of the five need nothing but a
+    browser tab or a plugin-store click. The news is in the small print, though. <strong>facet has added an
+    MIT licence</strong> &mdash; after ten consecutive weeks of this newsletter re-checking it and reporting
+    &ldquo;still no licence&rdquo;, the local photo-culling engine is now pickable, and it goes straight into
+    the issue. That is the whole point of keeping a re-check list, and it is the first time in ten weeks the
+    list has paid out. Ratings have not moved since 3 December, so the steer is unchanged: music keeps a slot,
+    the vault keeps a slot, and the game slot stays. Photography was being rested on a single thumbs-down and
+    comes back anyway, because a licence changing is a bigger fact than one rating. The projects slot is
+    honestly a read-don't-install this week, and I say so. Nothing was downloaded or run: every claim below
+    is what a project says about itself, weighed against forks, open issues and when it was last pushed.</p>
 
     <h2>Try this weekend</h2>
-    <p class="section-note">One Python install on the Mac, one Node project, and one browser tab.</p>
+    <p class="section-note">A plugin-store click, a notation editor on the Mac, and the one that waited ten weeks for a licence.</p>
 
     <div class="piece">
-      <p class="work">copisteria</p>
-      <p class="composer">Printed sheet music in, MusicXML out &middot; the Mac, a Python install</p>
-      <p class="why"><strong>What it is.</strong> An optical music recognition reader. You give it page
-      images or a PDF of printed music; it gives you back <code>&lt;page&gt;.musicxml</code>. What makes it
-      different from the usual OMR project is the second stage: a symbol detector finds the notation, and
-      then a separate small <strong>evidence model</strong> reads those symbols in the context of the whole
-      page, so each decision comes with the evidence behind it. It writes that out too, as
-      <code>&lt;page&gt;.reading.json</code>, plus an HTML viewer per page that renders the result with
-      Verovio next to the scan. The README says it is built for real scans rather than clean engraving,
-      explicitly including 1800s and 1900s editions, and that it works on some handwritten scores.</p>
-      <p class="why"><strong>Why it is for you.</strong> Turning paper into something a machine can read is
-      the single most load-bearing step in everything you do with scores &mdash; once a piece is MusicXML it
-      is also MIDI, also analysable, also editable, also feedable to anything else you build. This
-      newsletter already sent you an OMR tool (<strong>homr</strong>, back in October) and this is
-      deliberately the second, because it is a different bet: homr is end-to-end, this one shows its
-      working. For studying a quartet in score, &ldquo;here is what I read and here is why&rdquo; is worth
-      more than a slightly higher accuracy figure, because you can see where it went wrong instead of
-      finding out later. The nineteenth-century-editions claim is the part that matters most for the kind
-      of scores you actually have in front of you.</p>
-      <p class="why"><strong>To try it.</strong> About forty minutes on the Mac. Python 3.12, plus
-      <code>poppler-utils</code> only if you are feeding it PDFs, then <code>pip install -e .</code> in the
-      checkout. The weights are deliberately not in the repository: you fetch them from Hugging Face with
-      the <code>huggingface_hub</code> CLI into a local <code>models/</code> folder, and you must run from
-      the repository root because that is where it looks for them. Nothing is piped into a shell, nothing
-      asks for <code>sudo</code>, nothing wants an account or an API key. Start with one page you know well
-      and open the generated HTML viewer &mdash; the evidence view is the thing to look at, not the
-      MusicXML.</p>
-      <p class="risk"><strong>Risk.</strong> <strong>Apache-2.0</strong> on the code, which is a clean
-      permissive licence with an attribution and NOTICE obligation. <strong>But the model weights are a
-      separate question the README does not answer</strong>: it links their Hugging Face model cards and
-      states no licence for them itself, so if you ever did anything but personal use, check the cards
-      first. <strong>52 stars, 12 forks, 15 open issues</strong>, created 4 October 2026 &mdash; 74 days
-      old, comfortably past the 30-day rule &mdash; and last pushed 6 December. It has roughly doubled in
-      stars since this newsletter first noticed it in November, and a four-to-one star-to-fork ratio is the
-      healthy end of what gets looked at here. Three honest cautions. The accuracy figures are the
-      developer's own benchmarks, not independent results. It names a known weakness itself: unmarked
-      triplets can be read as plain notes, which for the repertoire you read is not a trivial failure mode.
-      And the README <strong>never names a supported operating system</strong> and never says whether a GPU
-      is wanted &mdash; Python 3.12 is the only stated requirement, so macOS is my inference from that and
-      from there being no CUDA anywhere in the instructions, not its promise. Network is needed once, to
-      pull the weights; after that nothing in the documented flow leaves the machine, and no telemetry is
-      mentioned.</p>
-      <p class="meta">Apache-2.0 (weights unstated) &middot; 52 stars &middot; 12 forks &middot; created 4 October 2026 &middot; last pushed 6 December 2026</p>
+      <p class="work">Dragger</p>
+      <p class="composer">Drag any block of a note to where it belongs &middot; Obsidian, on the Mac, two minutes</p>
+      <p class="why"><strong>What it is.</strong> An Obsidian plugin that lets you pick a block up and move
+      it with the mouse, the way Notion does. Not just paragraphs: headings, list items, tasks, blockquotes,
+      callouts, tables, code blocks and maths blocks, with multi-line selections dragged as a group. Dragging
+      sideways sets the indent level, so promoting a sub-point to a top-level one is the same gesture as
+      moving it.</p>
+      <p class="why"><strong>Why it is for you.</strong> This is the least glamorous pick this newsletter has
+      ever sent and probably the one with the best chance of still being installed in a year. Your vault notes
+      are long, structured and constantly reorganised &mdash; front-door notes, project indexes, a note that
+      lists its own subfolders &mdash; and reordering them today means select, cut, find the insertion point,
+      paste, fix the indent. There is no cleverness here to evaluate and nothing to be sceptical about: it is
+      one missing gesture, added. If it annoys you, you turn it off in the same place you turned it on.</p>
+      <p class="why"><strong>To try it.</strong> Two minutes. Settings &rarr; Community plugins &rarr; Browse,
+      search &ldquo;Dragger&rdquo;, install, enable. No build step, no terminal, nothing to clone. The README
+      has a tip worth taking: the drag handle works best with line numbers switched on. Desktop first &mdash;
+      macOS, Windows and Linux &mdash; and the author says Android is tested.</p>
+      <p class="risk"><strong>Risk.</strong> <strong>MIT</strong>, clean, with a LICENSE file in the repo.
+      <strong>296 stars, 16 forks, 14 open issues</strong>, created 5 February 2026 &mdash; 322 days, easily
+      the oldest thing here &mdash; and pushed yesterday. An eighteen-to-one star-to-fork ratio is on the high
+      side, but a single-purpose plugin that nobody needs to fork to use is exactly where that ratio means
+      least; what it has instead is a test suite the README puts at 229 tests and a CI badge. Three honest
+      notes. <strong>It never mentions iPad or iOS</strong> &mdash; Android is the only mobile platform
+      claimed, so assume no on the iPad until you see otherwise. The page contradicts itself about the minimum
+      Obsidian version (the text says 1.0.0, a badge says 1.13.0), so if it misbehaves, check your version
+      first. And the roadmap still lists cross-document dragging as unbuilt, so this moves blocks inside one
+      note, not between notes. No accounts, no keys, no telemetry mentioned &mdash; though the README does not
+      say outright that it makes no network requests, which for a plugin with no reason to is the kind of
+      silence I am happy enough with.</p>
+      <p class="meta">MIT &middot; 296 stars &middot; 16 forks &middot; created 5 February 2026 &middot; last pushed 23 December 2026</p>
       <p>
-        <a class="listen" href="https://github.com/kobimusic/copisteria">Repository</a>
-        <a class="score-link" href="https://huggingface.co/kobimusic">The model cards</a>
+        <a class="listen" href="https://github.com/Ariestar/obsidian-dragger">Repository</a>
+        <a class="score-link" href="https://github.com/Ariestar/obsidian-dragger/releases">Releases</a>
       </p>
       <div class="rate">
         <span class="rate-label">Rate this</span>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-music&amp;item=kobimusic-copisteria&amp;rating=up">&#128077; Loved it</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-music&amp;item=kobimusic-copisteria&amp;rating=mid">&#128578; Good</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-music&amp;item=kobimusic-copisteria&amp;rating=down">&#128078; Not for me</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-vault&amp;item=ariestar-obsidian-dragger&amp;rating=up">&#128077; Loved it</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-vault&amp;item=ariestar-obsidian-dragger&amp;rating=mid">&#128578; Good</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-vault&amp;item=ariestar-obsidian-dragger&amp;rating=down">&#128078; Not for me</a>
       </div>
     </div>
 
     <div class="piece">
-      <p class="work">Mesh Avatar Studio</p>
-      <p class="composer">One drawing becomes an animated talking avatar &middot; the Mac, Node, and a browser player</p>
-      <p class="why"><strong>What it is.</strong> You give it a single illustration of a character. A coding
-      agent &mdash; Claude Code or Codex &mdash; cuts it into mesh layers and rigs it, and then you fine-tune
-      the rig in a local editor with a live preview. The result blinks, breathes, talks, turns its head and
-      moves its hair. A separate Live page can drive it from your webcam and microphone, with face tracking
-      running locally through bundled MediaPipe models, and it will hand you an OBS browser-source URL so it
-      can be a presenter in a stream. There is also a Player page that runs a finished avatar with nothing
-      installed at all.</p>
-      <p class="why"><strong>Why it is for you.</strong> The avatar question has been sitting in your
-      YouTube plans unresolved for months, and the reason it stays unresolved is that the two available
-      answers are both bad: pay a subscription for a hosted talking-head service, or model something in 3D
-      you do not have time to model. This is the third answer, and it is the one that suits how you work
-      &mdash; a drawing plus an agent you already run plus an editor you can open. Two parts of it are worth
-      more than the avatar itself. The <strong>file format is yours</strong>: a <code>.mavatar</code> holds
-      the rig, the built layers and the expressions, and it exports PNGs, a ZIP of eight expressions and
-      WebM, so nothing is trapped in somebody's cloud. And the <strong>Player runs in a browser</strong>,
-      which is the only way a thing like this ever gets looked at on the iPad.</p>
-      <p class="why"><strong>To try it.</strong> An hour, on the Mac, and you need a character drawing ready
-      first &mdash; that is the real prerequisite. Node 22.17+ and Git, then
-      <code>npx create-mesh-avatar-studio</code>, <code>cd mesh-avatar-studio</code>,
-      <code>npm run dev</code>; the editor opens on a local address. There is a <code>npm run doctor</code>
-      if you clone instead. No <code>curl | sh</code> and no <code>sudo</code> anywhere in the instructions.
-      Before any of that, the fastest look is the project's own demo page, which is a static GitHub Pages
-      build &mdash; open it on the iPad to see what the output actually looks like before spending the
-      evening.</p>
-      <p class="risk"><strong>Risk.</strong> <strong>MIT</strong>, and genuinely active &mdash;
-      <strong>2,709 stars, 292 forks, only 2 open issues</strong>, created 4 October 2026 (74 days) and
-      pushed yesterday. A nine-to-one star-to-fork ratio on a repo that young is the better side of the
-      line, though 2,709 stars in ten weeks is still a number to hold lightly. Four things to know.
-      <strong>The bundled sample character, Miko, is not MIT</strong> &mdash; she has her own usage
-      guidelines that permit modifying her in your own work but not redistributing her on her own, so use
-      your own drawing if anything is going public. <strong>One documented command sends your image to
-      OpenAI</strong>: the drawn-variants step of <code>npm run create</code> wants a signed-in Codex CLI
-      and uses OpenAI image generation. It asks first, and <code>--no-variants</code> keeps the whole thing
-      local, which is how I would run it. The editor, the face tracking and the Player are local, the Player
-      uploads nothing, and no telemetry is mentioned. The native transparent desktop avatar is macOS-only
-      and the README calls it experimental with APIs that may change, as is body tracking &mdash; face
-      tracking is the stable part. And building an avatar <strong>requires a coding agent</strong>, so this
-      is not a tool you hand to someone who does not run one.</p>
-      <p class="meta">MIT (sample character excepted) &middot; 2,709 stars &middot; 292 forks &middot; created 4 October 2026 &middot; last pushed 16 December 2026</p>
+      <p class="work">Ossia</p>
+      <p class="composer">A notation editor your agent can write into &middot; the Mac, a downloaded installer</p>
+      <p class="why"><strong>What it is.</strong> A score editor for macOS and Windows, written in Rust, that
+      connects to a coding agent you already run &mdash; Claude Code, Codex, OpenCode &mdash; over MCP, so you
+      can ask for a change to the score in words and watch it happen in the editor. Underneath the agent
+      connection it is a real notation program: write and arrange, import MusicXML, MIDI, PDF and page images
+      (with optical recognition, local or online), export PDF, PNG, SVG, MusicXML, MIDI and WAV, play back
+      with looping, speed control and a metronome, annotate and draw on a score, and sync those annotations
+      live between devices on the same network.</p>
+      <p class="why"><strong>Why it is for you.</strong> Two reasons, and the second is the real one. First,
+      the import and export list is the full set you care about &mdash; a score that arrives as a PDF leaves as
+      MusicXML and MIDI, which is the conversion that unlocks everything else you build. Second, and more
+      interesting: this is the first notation editor this newsletter has seen where the agent is a first-class
+      way in rather than a bolted-on generator. You write MIDI from scratch in Python; the awkward part has
+      always been that the result is a file you then have to open somewhere else to see as notation. Here the
+      editor is the thing the agent is talking to, so &ldquo;make bars 17&ndash;24 an augmentation of the
+      opening&rdquo; and seeing the stave redraw are the same action. The annotation-and-sync feature is the
+      sleeper: marking up a score on the Mac and having the marks appear on the iPad on the same network is
+      exactly how score study actually works.</p>
+      <p class="why"><strong>To try it.</strong> Half an hour on the Mac. Download the Apple Silicon installer
+      from the project's Releases page and install it, then point it at your agent in the app's own setup. The
+      README also offers an agent-assisted install &mdash; you hand your agent a URL and let it run the
+      commands &mdash; which I would skip, because the README does not list what those commands are. Start by
+      importing a MusicXML file you already have rather than a PDF: that exercises the editor without putting
+      the experimental half in the path.</p>
+      <p class="risk"><strong>Risk.</strong> <strong>GPL-3.0-or-later</strong> on the application, and a mixed
+      picture underneath it that the README states plainly: some optional audio models (MuScriptor, DuET) ship
+      weights under <strong>CC BY-NC 4.0</strong>, non-commercial only, and some of the transcription tools are
+      AGPL-3.0. Fine for your own study, worth re-reading if anything ever went commercial. <strong>51 stars,
+      11 forks, 3 open issues</strong>, created 10 November 2026, so <strong>44 days old</strong> &mdash; past
+      the 30-day rule but the youngest pick in this issue, and this newsletter had it on the radar last week
+      saying &ldquo;worth a look in a month&rdquo;. What changed in a week is honestly not much: ten stars, two
+      forks and daily pushes. What moved it up is reading the README rather than the description &mdash; the
+      feature list is a shipping notation editor, not a demo. Still: <strong>51 stars is thin, and you would be
+      installing a desktop application</strong>, so treat it as a look rather than a migration. Four specifics.
+      <strong>The installers are unsigned and the macOS app is not notarized</strong>, so Gatekeeper will object
+      and you will have to approve it by hand &mdash; decide how you feel about that before you download.
+      <strong>Audio transcription is labelled experimental</strong> by the author. Network: online recognition
+      <em>uploads your file</em> to the chosen service, model files and instrument sounds download from their
+      original hosts (the piano sound works offline), and LAN score sharing is off until you switch it on at
+      both ends. Update sources default to GitHub. No telemetry is mentioned. Intel Macs get a cut-down
+      experience &mdash; most of the transcription models are not supported there.</p>
+      <p class="meta">GPL-3.0 (some optional model weights CC BY-NC 4.0) &middot; 51 stars &middot; 11 forks &middot; created 10 November 2026 &middot; last pushed 24 December 2026</p>
       <p>
-        <a class="listen" href="https://shinshin86.github.io/mesh-avatar-studio/">See what it makes</a>
-        <a class="score-link" href="https://github.com/shinshin86/mesh-avatar-studio">Repository</a>
+        <a class="listen" href="https://github.com/micooz/ossia/releases">Download a release</a>
+        <a class="score-link" href="https://github.com/micooz/ossia">Repository</a>
       </p>
       <div class="rate">
         <span class="rate-label">Rate this</span>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-video&amp;item=shinshin86-mesh-avatar-studio&amp;rating=up">&#128077; Loved it</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-video&amp;item=shinshin86-mesh-avatar-studio&amp;rating=mid">&#128578; Good</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-video&amp;item=shinshin86-mesh-avatar-studio&amp;rating=down">&#128078; Not for me</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-music&amp;item=micooz-ossia&amp;rating=up">&#128077; Loved it</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-music&amp;item=micooz-ossia&amp;rating=mid">&#128578; Good</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-music&amp;item=micooz-ossia&amp;rating=down">&#128078; Not for me</a>
       </div>
     </div>
 
     <div class="piece">
-      <p class="work">Mathua</p>
-      <p class="composer">Maths that will not let you move on until you have actually got it &middot; any browser</p>
-      <p class="why"><strong>What it is.</strong> An adaptive maths engine built around one idea it takes
-      seriously: <strong>mastery gating</strong>. A learner cannot advance to a concept until its
-      prerequisites are mastered, and then <strong>FSRS-6 spaced repetition</strong> brings each concept
-      back for review before it decays. It claims just over three thousand concepts across thirty courses,
-      from fourth grade through university level, with problems generated rather than drawn from a fixed
-      bank. Around a third of them want symbolic answers &mdash; expressions, polynomials, complex numbers
-      &mdash; which is why the self-hosted version wants Python and <code>sympy</code>. There are also
-      read-only progress links you can hand to a parent or teacher, and CSV export of the whole transcript.</p>
-      <p class="why"><strong>Why it is for you.</strong> Not primarily for the children, and I want to be
-      straight about that &mdash; it starts at fourth-grade level, which is above times tables and number
-      bonds. It is here for the <strong>design</strong>. You build learning games, and the hardest problem
-      in a learning game is not content, it is knowing what the child has actually got and what to show
-      next; this is a complete, legible, MIT-licensed implementation of the two mechanisms that answer that,
-      prerequisite gating and a well-regarded scheduling algorithm, in Go with a SQLite file and no
-      ceremony. You can read it in an evening and lift the shape of it. And it is a genuine second use: it
-      is a credible free alternative to the paid mastery-based maths services, for the years when your own
-      children reach it &mdash; or for an afternoon of your own, since it goes up to university level.</p>
-      <p class="why"><strong>To try it.</strong> Ten minutes: open <strong>mathua.com</strong>, which the
-      README says starts without an account, with guest progress kept in the browser until you sign up.
-      Running it yourself is a separate evening but an unusually clean one for what it is: Go 1.26+ and
-      Node 24, <code>go build -o bin/mathua ./cmd/mathua</code>, then
-      <code>./bin/mathua --serve --port 8080</code>, SQLite by default with no configuration. Python 3.11+
-      with <code>sympy</code> only if you want the symbolic answers. Docker Compose exists and is explicitly
-      optional, which matters for the NAS. No <code>curl | sh</code>, no <code>sudo</code>.</p>
-      <p class="risk"><strong>Risk.</strong> <strong>Code MIT &mdash; but the licence does not cover all the
-      content.</strong> The README is clear that lesson material adapted from OpenStax and Algebrica stays
-      under <strong>CC BY-NC-SA 4.0 and CC BY-NC 4.0</strong>, so the non-commercial condition travels with
-      anything you reuse. <strong>459 stars, 50 forks, zero open issues</strong>, created 28 April 2026 and
-      pushed yesterday: a nine-to-one star-to-fork ratio, well-maintained-looking, though zero open issues
-      on a project this size reads more like an empty tracker than a solved one. Data: keeping progress
-      beyond the browser needs an account on someone else's service, and the README names a list of external
-      pieces &mdash; DiceBear avatars, MathLive for maths input, and optional cloud-file, LMS, MCP and
-      Cloudflare R2 backup integrations. No telemetry is described, which is not the same as none. The
-      README mentions a &ldquo;bring your own key&rdquo; AI ecosystem without saying whether those features
-      are required; nothing in the core flow appears to need a key. One caution of my own:
-      <strong>mathua.com answered, but it is a JavaScript application and a plain fetch could not read what
-      it serves</strong>, so the no-account claim is the README's, not something confirmed here.</p>
-      <p class="meta">MIT (lesson content CC BY-NC-SA 4.0 / CC BY-NC 4.0) &middot; 459 stars &middot; 50 forks &middot; created 28 April 2026 &middot; last pushed 16 December 2026</p>
+      <p class="work">Facet</p>
+      <p class="composer">Ten weeks on the re-check list, and this week it got a licence &middot; the Mac, a clone and a script</p>
+      <p class="why"><strong>What it is.</strong> A local photo culling engine. It scores every image across
+      nine dimensions &mdash; aesthetic quality through to face sharpness &mdash; and groups bursts, blinks,
+      near-identical frames and outright duplicates, then gives you a web gallery to browse, cull and organise
+      through. It reads JPEG, HEIC, ten RAW formats, JPEG XL, AVIF, PNG, WebP and TIFF.</p>
+      <p class="why"><strong>Why it is for you.</strong> It is the exact shape of the problem you have: tens of
+      thousands of photos, and the bottleneck is not storage or editing but deciding which of the eleven nearly
+      identical frames is the one to keep. But the reason it leads this section is the licence. This newsletter
+      has reported <strong>&ldquo;facet &mdash; still NOASSERTION&rdquo;</strong> every week since 19 October,
+      ten weeks running, in the part of the issue nobody reads, because the rule is that no licence means no
+      pick however good the project is. <strong>This week GitHub reports it as MIT</strong>, and the README now
+      says so in its own words: &ldquo;Facet's own code is MIT.&rdquo; So the re-check list has done the one
+      thing it exists to do. It also means photography, which was being rested on a single thumbs-down, gets a
+      pick anyway &mdash; a licence appearing is a harder fact than one rating.</p>
+      <p class="why"><strong>To try it.</strong> An evening, on the Mac, and it is the heaviest install in this
+      issue. The non-Docker path is the one for you: clone the repository, run <code>bash install.sh</code>
+      from inside it &mdash; which detects your hardware and installs the Python dependencies &mdash; then
+      activate the virtual environment and run <code>python viewer.py</code>. That is a script you have cloned
+      and can read first, not a pipe into a shell, and nothing asks for <code>sudo</code>. Apple Silicon picks
+      the Metal backend by itself. Docker is the recommended route on Linux, Windows and Intel Macs, which
+      also means <strong>the NAS is out</strong>, as ever. Point it at a few hundred photos first, not the
+      whole library.</p>
+      <p class="risk"><strong>Risk.</strong> <strong>Code MIT as of this week &mdash; but the default models
+      are not.</strong> The README is explicit: the stock scoring models (TOPIQ and LIQE from pyiqa, and the
+      InsightFace weights) are non-commercial, and you set <code>licensing.mode: commercial</code> to swap in
+      permissively licensed replacements. For culling your own photos that is irrelevant; for anything else it
+      is the whole question. <strong>465 stars, 45 forks, 6 open issues</strong>, created 16 February 2026 (311
+      days) and pushed this morning. A ten-to-one star-to-fork ratio and a tracker with six things in it: this
+      is a real, maintained project, and the author says plainly that it is a single developer with no
+      commercial support and no RAW editing. Data: <strong>processing is local</strong> &mdash;
+      &ldquo;everything runs on your machine&rdquo; &mdash; with no cloud service, account or API key needed,
+      and it actively switches off the usage statistics in the Hugging Face, ONNX, OpenVINO and Angular
+      libraries it uses, which is a better-than-average sign. Three things to know all the same.
+      <strong>Models are downloaded from Hugging Face, GitHub and Google on first run</strong> and it may
+      contact Hugging Face again when loading one. <strong>The MCP endpoint is on by default</strong> and there
+      is a WebDAV inbox and album share links, so read the viewer configuration before you expose anything
+      beyond localhost. And the quality score is, in the README's own words, &ldquo;model-based and
+      approximate&rdquo;: expect to tune the weights rather than trust the ranking, and the best models want a
+      GPU you do not have, so run it CPU-only and expect it to be slow.</p>
+      <p class="meta">MIT (default models non-commercial) &middot; 465 stars &middot; 45 forks &middot; created 16 February 2026 &middot; last pushed 24 December 2026</p>
       <p>
-        <a class="listen" href="https://mathua.com">Open it in a tab</a>
-        <a class="score-link" href="https://github.com/chuma-beep/mathua">Repository</a>
+        <a class="listen" href="https://github.com/ncoevoet/facet">Repository</a>
+        <a class="score-link" href="https://ncoevoet.github.io/facet/">Installation docs</a>
       </p>
       <div class="rate">
         <span class="rate-label">Rate this</span>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-teaching&amp;item=chuma-beep-mathua&amp;rating=up">&#128077; Loved it</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-teaching&amp;item=chuma-beep-mathua&amp;rating=mid">&#128578; Good</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-teaching&amp;item=chuma-beep-mathua&amp;rating=down">&#128078; Not for me</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-photo&amp;item=ncoevoet-facet&amp;rating=up">&#128077; Loved it</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-photo&amp;item=ncoevoet-facet&amp;rating=mid">&#128578; Good</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-photo&amp;item=ncoevoet-facet&amp;rating=down">&#128078; Not for me</a>
       </div>
     </div>
 
     <h2>For your projects</h2>
-    <p class="section-note">The video pipeline &mdash; and the thing it has never been able to do.</p>
+    <p class="section-note">Three.js, the video pipeline &mdash; and a pick to read rather than install.</p>
 
     <div class="piece">
-      <p class="work">claude-real-video</p>
-      <p class="composer">Lets the agent that built the video actually look at it &middot; the Mac, pip and ffmpeg</p>
-      <p class="why"><strong>What it is.</strong> A command-line tool, <code>crv</code>, that turns a video
-      into something a language model can read. It pulls keyframes at scene changes with a minimum density
-      floor so quiet stretches are not skipped, throws away near-duplicate frames with a pixel-diff sliding
-      window, and gets a transcript from existing subtitles or from Whisper. You end up with a folder of
-      frames, <code>transcript.txt</code> and a <code>MANIFEST.txt</code>. The options are the interesting
-      part: <code>--grid</code> builds contact sheets, <code>--why</code> narrows what it extracts for,
-      <code>--keep-audio</code> keeps the soundtrack. There is a Python API, and it installs as a Claude
-      Code skill by copying a folder.</p>
-      <p class="why"><strong>Why it is for you &mdash; and which project.</strong> The video pipeline: the
-      one that records HTML scenes with Playwright and joins them with ffmpeg. That pipeline has one
-      structural hole, and it is not a bug you can fix &mdash; <strong>the agent that builds the video
-      cannot watch the result</strong>. It can check that files exist and that durations add up, and then
-      it is blind to whether a caption ran off the bottom, a transition landed hard, or scene nine is
-      three seconds of nothing. This closes that loop with the pieces you already have on the machine:
-      extract frames from your own render, hand the contact sheet back to the agent, let it say what is
-      wrong. This newsletter rejected a project doing the same job in November because its only documented
-      install piped a script into a shell. This one is <code>pip install</code>. <strong>Use it, do not just
-      read it</strong> &mdash; it is a small tool that bolts straight onto the end of what you have, and the
-      deduplication and density logic is the part you would otherwise spend a weekend getting wrong.</p>
-      <p class="why"><strong>To try it.</strong> Twenty minutes. <code>pip install claude-real-video</code>,
-      and <code>pip install "claude-real-video[whisper]"</code> if you want transcription of something with
-      no subtitles. <code>ffmpeg</code> and <code>ffprobe</code> must be on the PATH &mdash; already true on
-      your machine; the README's own install line for that is <code>brew install ffmpeg</code> on macOS.
-      Point it at one of your own rendered videos with <code>--grid</code> and look at the contact sheet.
-      To wire it into Claude Code: <code>mkdir -p ~/.claude/skills</code> and copy the skill folder across.
-      Python 3.10+, macOS, Windows and Linux.</p>
-      <p class="risk"><strong>Risk.</strong> <strong>MIT</strong>, <strong>2,445 stars, 214 forks, 2 open
-      issues</strong>, created 30 June 2026 and pushed two days ago; an eleven-to-one star-to-fork ratio and
-      a stated 0.3.0 release. Processing is local &mdash; the README is explicit that only the frames and
-      text you choose to paste into a model leave the machine, which is the right default and also means
-      <em>you</em> are the one who decides what goes to a provider. Two caveats worth your attention.
-      <strong>There is a paid add-on</strong>: &ldquo;crv Pro&rdquo;, nineteen dollars one-off, which adds a
-      motion pass and a breakdown report, and the repository's own homepage link points at the sales page.
-      The free tool does the extraction job described above in full, so this is not a case of the
-      interesting part being behind a wall &mdash; but it is a project with something to sell, and that is
-      worth knowing before you build on it. Second, feeding it a <em>URL</em> uses yt-dlp and therefore
-      contacts the video's host, and there is a <code>--cookies</code> option for login-gated sources; for
-      your own renders none of that applies, since the input is a local file. Whisper's model weights are
-      downloaded on first use and the README never says which size or how large. No telemetry is mentioned.
-      Linux install of ffmpeg uses <code>sudo apt install</code>, which is stated plainly and is not the
-      tool's own installer.</p>
-      <p class="meta">MIT &middot; 2,445 stars &middot; 214 forks &middot; created 30 June 2026 &middot; last pushed 15 December 2026</p>
+      <p class="work">ThreeRT</p>
+      <p class="composer">Three.js scenes rendered natively, with real path tracing &middot; learn from, don't install yet</p>
+      <p class="why"><strong>What it is.</strong> A native runtime for three.js. You write an ordinary three.js
+      scene and it renders outside the browser, with three renderers to choose from: a real-time
+      <em>path tracer</em> that needs ray-tracing hardware (any M-series Mac qualifies), a WebGPU renderer that
+      runs on anything, and a hybrid of the two. It builds desktop and mobile apps from the same scene. A
+      research project from a company, extracted into its own repository on 10 November.</p>
+      <p class="why"><strong>Why it is for you &mdash; and which project.</strong> The video pipeline: the one
+      that records HTML scenes with Playwright and stitches them with ffmpeg. The ceiling on that pipeline has
+      always been that a headless browser is doing the drawing, so what you can record is what WebGL will give
+      you in real time &mdash; no real reflections, no global illumination, nothing you would call cinematic.
+      ThreeRT is the first thing I have seen that keeps the authoring side you already know (a three.js scene,
+      written as code, diffable, generatable by an agent) and swaps the renderer for a path tracer on hardware
+      you already own. It is also relevant to the Godot and three.js work generally, as a worked example of
+      taking a browser API and reimplementing it natively in Rust.</p>
+      <p class="why"><strong>To try it &mdash; or rather, not to.</strong> <strong>Read it, don't build it,
+      this weekend.</strong> Being straight about why: <strong>the repository has no releases and ships no
+      binaries at all</strong>, so there is no app to download. The documented path is a clone, then
+      <code>npm ci</code>, and building the engine itself needs Rust, Node 24 and Bun on the machine. That is
+      a weekend of toolchain before you see a single frame, and it is a research project that may change
+      shape. Twenty minutes with the project's own site and the repository will tell you whether the idea is
+      worth coming back to in three months, which is the right use of it today.</p>
+      <p class="risk"><strong>Risk.</strong> <strong>MIT</strong>, covering the macOS and iPhone apps in the
+      repository too; the assets are deliberately not in the repository and third-party ones keep their own
+      terms, and the project states it is not affiliated with three.js. <strong>983 stars, 78 forks, 13 open
+      issues</strong>, created 10 November 2026 &mdash; 44 days, so just past the rule &mdash; and pushed this
+      morning. Nine-hundred-odd stars in six weeks is a number to hold lightly, and a twelve-to-one
+      star-to-fork ratio on a repository you must build from source is the expected shape. Specifics worth
+      knowing: <strong>hybrid ray tracing and the console targets are labelled experimental</strong> by the
+      authors, the performance figures are the project's own benchmarks and the README itself notes cases
+      where plain three.js is faster, and the asset setup script downloads third-party assets while some
+      bundled Android demos fetch content at launch. No accounts, keys or telemetry are mentioned &mdash;
+      though for a project this young, not mentioned is not the same as not there. One thing I am flagging
+      because it is in the README rather than because it affects you: among its experimental targets are old
+      games consoles, and the PS3 build requires custom firmware. That is not what you would use this for, and
+      it is not a reason to avoid it &mdash; it is just the kind of detail worth seeing before you read the
+      page yourself.</p>
+      <p class="meta">MIT &middot; 983 stars &middot; 78 forks &middot; created 10 November 2026 &middot; last pushed 24 December 2026 &middot; no releases</p>
       <p>
-        <a class="listen" href="https://github.com/HUANGCHIHHUNGLeo/claude-real-video">Repository</a>
-        <a class="score-link" href="https://pypi.org/project/claude-real-video/">On PyPI</a>
+        <a class="listen" href="https://github.com/meshy-dev/ThreeRT">Repository</a>
+        <a class="score-link" href="https://threert.dev">The project's own site</a>
       </p>
       <div class="rate">
         <span class="rate-label">Rate this</span>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-video&amp;item=huangchihhungleo-claude-real-video&amp;rating=up">&#128077; Loved it</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-video&amp;item=huangchihhungleo-claude-real-video&amp;rating=mid">&#128578; Good</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-video&amp;item=huangchihhungleo-claude-real-video&amp;rating=down">&#128078; Not for me</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-code&amp;item=meshy-dev-threert&amp;rating=up">&#128077; Loved it</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-code&amp;item=meshy-dev-threert&amp;rating=mid">&#128578; Good</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-code&amp;item=meshy-dev-threert&amp;rating=down">&#128078; Not for me</a>
       </div>
     </div>
 
     <h2>A game</h2>
-    <p class="section-note">One hour, one browser tab, no sign-up, and the bots say they are bots.</p>
+    <p class="section-note">A browser tab, a world map, and nations that will argue back.</p>
 
     <div class="piece">
-      <p class="work">LibreHold</p>
-      <p class="composer">Grow a village into a castle and take your neighbour's &middot; any browser, including the iPad</p>
-      <p class="why"><strong>What it is.</strong> A multiplayer village strategy game in a browser: fifteen
-      buildings, twelve unit types, scouting, field battles, a market, loyalty and conquest. The thing that
-      makes it worth a Saturday rather than a fortnight is the <strong>instant game</strong> &mdash; a
-      one-hour match on a small map running at a hundred times speed, up to twelve players and eighteen
-      bots, where holding sixty per cent of the villages ends it early. Everyone starts with the same
-      hundred axemen, thirty light cavalry and a hetman. There are also private worlds you join by invite
-      link or QR code, and persistent long worlds that run over days.</p>
-      <p class="why"><strong>Why it is for you.</strong> This is the genre that ate a great many evenings in
-      the 2000s, and the reason nobody plays them now is that they were all built to take months of your
-      life and then sell you a shortcut. Here the whole arc is compressed into an hour, there is nothing to
-      buy because there is nothing being sold, and <strong>the bots are always labelled as bots</strong>
-      &mdash; which is a small design decision that tells you a lot about the project's honesty. It is a
-      browser tab, so it is the iPad after dinner rather than anything installed, and the invite-link
-      private world is the shape that works for playing with someone else without either of you signing up
-      for anything.</p>
-      <p class="why"><strong>To try it.</strong> Open <strong>librehold.org</strong> and press Play now. No
-      download and no sign-up for an instant game &mdash; you get a guest nickname. An account only comes in
-      for long worlds and private games. Self-hosting is possible but <strong>needs Docker</strong>
-      (Postgres plus the server image via <code>docker compose up -d</code>, with your own
-      <code>DB_PASSWORD</code> and <code>ADMIN_PASSWORD</code> in a <code>.env</code>), which rules out the
-      NAS &mdash; so treat the hosted game as the way in, not as a fallback.</p>
-      <p class="risk"><strong>Risk.</strong> <strong>Code AGPL-3.0, and the artwork is not open at all</strong>
-      &mdash; a genuinely mixed licence, and the README says so plainly: the pixel art is the project's own
-      and may be used unchanged on non-commercial LibreHold servers, fonts are SIL OFL 1.1, and additional
-      terms require keeping the credits, renaming a modified version and publishing source if you run one
-      for others. <strong>It states an alpha warning in its own words</strong>: rules and balance still
-      change, and <em>worlds or accounts may be reset between updates</em>. Treat any progress as
-      disposable, which an hour-long match makes easy. <strong>70 stars, 17 forks, 7 open issues</strong>,
-      created 28 October 2026, so 50 days old &mdash; past the 30-day rule but the youngest thing here. The
-      four-to-one star-to-fork ratio is the healthiest number in this issue, and seventy stars is a project
-      nobody has hyped. Data: the hosted game runs on a server operated by someone else, every order is a
-      database transaction, and <strong>the README describes no privacy policy and does not say what the
-      hosted service collects</strong>. For a guest instant game that is a nickname and some moves; for a
-      long world with an account it is worth a thought. It never names the iPad, though it does say it works
-      on phones.</p>
-      <p class="meta">AGPL-3.0 (artwork and fonts licensed separately) &middot; 70 stars &middot; 17 forks &middot; created 28 October 2026 &middot; last pushed 13 December 2026</p>
+      <p class="work">Open Historia</p>
+      <p class="composer">Alternate history on a world map, with nations you negotiate with in words &middot; any browser, including the iPad</p>
+      <p class="why"><strong>What it is.</strong> A grand-strategy game on an interactive world map: you take a
+      nation, move troops, fight battles, and conduct diplomacy by <em>talking</em> to the other nations, which
+      are run by a language model and answer in character. Events are generated as you play, there is an
+      advisor, a map editor and a community scenario hub, and games save in your browser. It bills itself as
+      an open-source alternative to a commercial game of the same shape, and says in writing that it is
+      unaffiliated and that the other game's trademarks are its own.</p>
+      <p class="why"><strong>Why it is for you.</strong> The history interest and the game slot land on the
+      same square for once. This is counterfactual history you play rather than read &mdash; and the diplomacy
+      being conversational is the part that would not have been possible three years ago and is the reason to
+      look now rather than at the next one. It runs in a browser tab and saves locally, so it is the iPad after
+      dinner, and the map editor and scenario hub mean a scenario can be built rather than only played, which
+      is closer to the Roman Colchester instinct than it first looks.</p>
+      <p class="why"><strong>To try it.</strong> Open <strong>openhistoria.com</strong>. No account and no
+      download. <strong>But read the caveat first:</strong> in the browser version you supply your own AI
+      provider key, which goes straight to that provider, and the model is what the diplomacy and the events
+      are made of &mdash; so the interesting part does cost something per game unless you point it at a local
+      model instead, which it supports (Ollama or LM Studio, and your Mac can run one). Offline desktop builds
+      exist for macOS as well, unsigned, needing manual approval on first launch; the README does not say
+      whether those need a key too. Self-hosting is a clone, <code>npm install</code> and a Node server, with
+      no Docker required &mdash; which, unusually, means the NAS is not automatically out.</p>
+      <p class="risk"><strong>Risk.</strong> <strong>AGPL-3.0-or-later</strong> on the code, with scenarios and
+      the bundled music under <strong>CC BY 4.0</strong> &mdash; a clean, fully open set, and the music is
+      credited. <strong>208 stars, 91 forks, 52 open issues</strong>, created 1 March 2026 (298 days) and pushed
+      yesterday. <strong>Ninety-one forks against two hundred and eight stars is the healthiest ratio in this
+      issue by a distance</strong> &mdash; better than two to one &mdash; and on a game that means people are
+      building scenarios and changing it, not just bookmarking it. Against that: the project labels itself
+      <strong>&ldquo;early development&rdquo;</strong>, and fifty-two open issues on a game this age says
+      moving target. The honest objection is the key: you have said you dislike projects where the interesting
+      part needs a paid account, and left to its default this is one &mdash; the local-model route is the
+      answer, but it is a route you have to take deliberately. Data: your key goes to your provider, not to
+      them; the hosted site keeps saves in your own browser; the README names no account and no paid service of
+      its own, and describes no privacy policy for the hosted version either. It does not mention the iPad, but
+      it is a browser game with an Android build, so a tab should work.</p>
+      <p class="meta">AGPL-3.0 (scenarios and music CC BY 4.0) &middot; 208 stars &middot; 91 forks &middot; created 1 March 2026 &middot; last pushed 23 December 2026</p>
       <p>
-        <a class="listen" href="https://librehold.org">Play it in a tab</a>
-        <a class="score-link" href="https://github.com/librehold-game/librehold">Repository</a>
+        <a class="listen" href="https://openhistoria.com/">Play it in a tab</a>
+        <a class="score-link" href="https://github.com/Open-Historia/open-historia">Repository</a>
       </p>
       <div class="rate">
         <span class="rate-label">Rate this</span>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-game&amp;item=librehold-game-librehold&amp;rating=up">&#128077; Loved it</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-game&amp;item=librehold-game-librehold&amp;rating=mid">&#128578; Good</a>
-        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-17&amp;cat=gh-game&amp;item=librehold-game-librehold&amp;rating=down">&#128078; Not for me</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-game&amp;item=open-historia-open-historia&amp;rating=up">&#128077; Loved it</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-game&amp;item=open-historia-open-historia&amp;rating=mid">&#128578; Good</a>
+        <a href="https://script.google.com/macros/s/AKfycbx1bzCocMh1xf8zCYZ72Pg8dNkFm949fpMm82RExKkgXMsChltsUBdLWrDgFD7Y_jmiqg/exec?week=2026-12-24&amp;cat=gh-game&amp;item=open-historia-open-historia&amp;rating=down">&#128078; Not for me</a>
       </div>
     </div>
 
@@ -393,24 +372,30 @@ code{background:#E6EFEC; padding:0 .25rem; font-size:.9em;}
 
     <div class="aside">
       <ul class="plain">
-        <li><strong>Ossia</strong> &mdash; GPL-3.0, 41 stars, 9 forks, created 10 November, so <em>37 days
-        old</em> and only just the right side of the rule. Music notation software designed so that an agent
-        can write and edit a score through conversation, with LilyPond underneath. The idea is squarely
-        yours; forty-one stars and nine forks is far too thin to send you to install something. Worth a
-        look in a month.</li>
-        <li><strong>Atlas VTT</strong> &mdash; AGPL-3.0, 795 stars, 118 forks, a virtual tabletop that runs
-        <em>inside Obsidian</em>: battle maps, tokens, fog of war, dice and a separate player view. A
-        six-to-one fork ratio and plainly real. Held back by <strong>266 open issues</strong>, which on a
-        three-month-old plugin says moving target, and by the fact that it is built for role-playing rather
-        than the map work you would actually want it for.</li>
-        <li><strong>Jungle Trail</strong> &mdash; MIT, 327 stars, 53 forks, a first-person procedural jungle
-        in three.js where <em>every texture, mesh and sound is generated in code</em> and there is not one
-        external art asset. A lovely thing to read if you want to see how far procedural generation gets you
-        with no artist. Not the game slot because it is a technical demo more than a game, and this
-        newsletter already sent you a different project from the same author in October.</li>
-        <li><strong>Gridline</strong> &mdash; GPL-3.0, 311 stars, 16 forks, a music workstation built around
-        a grid. Left out on the fork ratio (nineteen to one) and because a browser DAW took the music slot
-        only last week; two workstations in two weeks is not what this is for.</li>
+        <li><strong>linecast</strong> &mdash; MIT, 725 stars, 28 forks, created 5 March 2026. Weather, the sun,
+        the moon, tides, radar, maps and a planetarium, all in the terminal, pure Python, &ldquo;no accounts or
+        API keys required&rdquo;, installable with <code>brew install linecast</code> or tried without
+        installing at all via <code>uvx linecast weather</code>. The closest thing to a free gift in this
+        week's research and it only missed the issue on room. Two caveats for when it comes back: the README
+        <em>also</em> documents a pipe-into-a-shell install, which is not the one to use, and with no saved
+        location it guesses yours from your IP address. UK tides I could not confirm &mdash; the named tide
+        services are elsewhere, though it claims global predictions.</li>
+        <li><strong>auto-fingering</strong> &mdash; Apache-2.0, 21 stars, 5 forks, created 16 November, so 38
+        days. A browser-only studio that works out piano fingering for a MusicXML score by beam-search, shows
+        it on an eighty-eight-key hand diagram and plays along over Web MIDI. Squarely aimed at getting back to
+        the piano, and twenty-one stars is too thin to send you to. Noted from its description and metadata
+        only: its README is not at the usual address, so it has not been read.</li>
+        <li><strong>copperhead</strong> &mdash; Apache-2.0, 794 stars, <strong>193 forks</strong>, created 18
+        July 2026. An agent that designs circuit boards by editing KiCad files directly and then checking its
+        own work with KiCad's own ERC and DRC. The fork ratio is four to one, which is real use. Held back by
+        <strong>439 open issues</strong>, a self-declared &ldquo;Status: early&rdquo;, and the README's own
+        admission that the agent loop is not yet proven end to end with a live model. Worth knowing that its
+        <code>check</code>, <code>explain</code> and <code>export bom</code> commands make no model calls at
+        all, so there is a free deterministic half.</li>
+        <li><strong>Open Garden Planner</strong> &mdash; GPL-3.0, 43 stars, 13 forks. CAD-precise 2D plans, a
+        3D view, sun-and-shade simulation and harvest tracking &mdash; the vine and the fig would both fit in
+        it. Left out on one line of your own: it is Windows-only, and you have said Windows-only tools are not
+        welcome unless they are for the PC's music work.</li>
       </ul>
     </div>
 
@@ -418,63 +403,67 @@ code{background:#E6EFEC; padding:0 .25rem; font-size:.9em;}
 
     <div class="thin">
       <ul class="plain">
-        <li><strong>Photography, for the fourth week, and optical design, for the second.</strong> Each has
-        exactly one rating and both are thumbs-down, so neither was searched. One thumbs-up on either brings
-        it straight back &mdash; that is all it takes.</li>
-        <li><strong>Remakes and recompilations of commercial games &mdash; an unusually large crop.</strong>
-        A static recompilation of a current Nintendo title at 9,227 stars, a Rust rewrite of a 2000s RTS, a
-        clean-room reimplementation of a 1997 RTS that plays your own retail copy, and a fan remake of a 1996
-        strategy game. Several are MIT or GPL and technically impressive. All of them are rule 3, every week,
-        without exception.</li>
-        <li><strong>The stealth browsers, a fourth week at the top of the <code>playwright</code>
-        search.</strong> 41,617 stars, 25,202 stars, 2,622 stars &mdash; headless browsers whose pitch is
-        passing bot detection. Rule 3 (evasion). They are not going away and they are not pickable; this is
-        the last week they get named.</li>
-        <li><strong>Agent skill packs, still dominating.</strong> An ffmpeg &ldquo;skill&rdquo; at 17,284
-        stars, a one-line website-builder skill at 2,006, a music-writing skill at 467. Collections of
-        prompts rather than software: rule 6 on the velocity, plus you have said you do not want prompt
-        packs.</li>
-        <li><strong>The video-slop tier, which is now most of the <code>ffmpeg</code> topic.</strong>
-        &ldquo;Clone any viral video&rdquo; at 33,087 stars, shot-by-shot video reverse-engineering at
-        19,683, auto-clipping for Shorts at 2,345. Your YouTube plans make these look on-topic; they are the
-        slop you have said you dislike, and none of them helps you decide what to cut.</li>
-        <li><strong>The licence re-checks, week nine &mdash; and nothing has moved.</strong>
-        <strong>abcjs</strong> is still <code>NOASSERTION</code>, pushed 14 December, 2,382 stars: still the
-        one whose licence would matter most to you. <strong>dolce</strong> (score recognition, reads and
-        writes ABC and MusicXML) &mdash; still none, 132 stars. <strong>facet</strong> (local photo scoring)
-        &mdash; still none, now 451. <strong>ori-studio</strong> (origami design and validation) &mdash;
-        still none, pushed today, 44 stars. <strong>velxio</strong> (browser Arduino and ESP32 emulator)
-        &mdash; still none, now 4,542 stars. Nine weeks, five active projects, not a licence between them.</li>
-        <li><strong>Everything created in the last 30 days.</strong> (Rule 1.) The youngest thing in this
-        issue is LibreHold at 50 days; Ossia on the radar, at 37 days, is the closest anything came to the
-        line.</li>
+        <li><strong>The licence re-checks, week ten &mdash; and one of them finally moved.</strong>
+        <strong>facet is now MIT</strong> and is a pick above, after ten weeks of <code>NOASSERTION</code>.
+        The rest have not budged: <strong>abcjs</strong> still <code>NOASSERTION</code>, 2,384 stars, 276 open
+        issues, pushed 14 December &mdash; still the one whose licence would matter most to you.
+        <strong>dolce</strong> (score recognition, reads and writes ABC and MusicXML) still none, 144 stars,
+        pushed today. <strong>ori-studio</strong> (origami design and validation) still none, 45 stars, 86 open
+        issues, pushed today. <strong>velxio</strong> (browser Arduino and ESP32 emulator) still none, now
+        4,640 stars. New to the list: <strong>BetterSPICE</strong>, a circuit simulator that shows live
+        voltages on the wires as you draw, 866 stars and 74 forks &mdash; no licence, so not pickable, and a
+        shame.</li>
+        <li><strong>Optical design, for the third week.</strong> One rating, a thumbs-down, so it was not
+        searched. Photography had the same and came back this week only because of the licence; one thumbs-up
+        on optics brings it back the same way.</li>
+        <li><strong>A large crop of remakes and recompilations.</strong> A fan remake of a 1996 strategy game at
+        438 stars, a Rust reimplementation of a 1997 RTS, an unofficial PC port of an Xbox 360 game, a browser
+        port of a current commercial platformer with 108 forks. Several are GPL or MIT and some are genuinely
+        clever. Rule 3, every week, without exception.</li>
+        <li><strong>A new one this week: game trainers and &ldquo;full version&rdquo; repositories.</strong>
+        Half a dozen near-identical accounts posting cheat panels for current paid games, and
+        &ldquo;Full-Version 2026&rdquo; pages for commercial titles, each sitting on exactly 100 or so stars
+        and zero forks. Most carry no licence at all; the two that stamp MIT on themselves are plainly not
+        distributing their own work, which is its own answer. Rules 2 and 3 together.</li>
+        <li><strong>Agent skill packs, which are now most of the games topics.</strong> A game-dev skill
+        collection at 17,673 stars, Blender skills at 7,252, an ffmpeg &ldquo;skill&rdquo; at 18,625, motion
+        graphics skills at 3,605. Prompts rather than software: rule 6 on the velocity, plus you have said you
+        do not want prompt packs.</li>
+        <li><strong>Local text-to-music studios, again.</strong> Prompt in, finished track out, at 417 stars
+        and rising. Eligible on every rule and still not sent: it is the slop you have said you dislike, and
+        none of it helps you write anything.</li>
+        <li><strong>Everything created in the last 30 days.</strong> (Rule 1.) This one is enforced by
+        construction rather than by judgement: every search this morning was bounded at 23 November, so
+        nothing younger than 31 days was ever looked at. Both Ossia and ThreeRT, at 44 days, are the closest
+        anything in the issue comes to the line.</li>
       </ul>
     </div>
 
     <div class="aside">
       <span class="label">A note on the method</span>
-      Thirty-one topic searches, rotated away from last week's: music theory, web audio, synthesizer,
-      LilyPond, ABC notation, generative music, music, MIDI, sheet music and three.js; browser games,
-      educational games, puzzle games, TypeScript games, HTML5 games, board games, strategy games and games
-      generally; maths, geometry, WebGL, PWAs and spaced repetition; Obsidian and Obsidian plugins; and
-      ffmpeg, Playwright, Astro, Google Apps Script, ESP32, KiCad and archaeology &mdash; plus thirteen
-      <code>repo:owner/name</code> searches to confirm each finalist's and each re-checked project's
-      licence, forks, issues and dates. Unchanged for a seventh week: the <code>gh</code> command line
-      reaches GitHub's search API, the MCP search tools were again absent from this morning's toolset, and
-      <code>repos/{owner}/{repo}</code> is still refused for anyone else's repository, so contributor lists
-      and release histories are not available and the Risk lines lean on forks, open issues and push dates
-      instead. READMEs came from <code>raw.githubusercontent.com</code>.
+      Forty-one topic searches, rotated away from last week's: Obsidian and Obsidian plugins, LilyPond,
+      MusicXML, MIDI, music theory, music education, web audio and generative music; manim, mathematics,
+      geometry and spaced repetition; browser games, HTML5 games, puzzle games, logic puzzles, board games,
+      strategy games, roguelikes, incremental games, tower defence, sudoku, Phaser, three.js, WebGL, PWAs and
+      physics simulation; KiCad, ESP32, LiDAR, QGIS, archaeology, history, astronomy, origami, phonics,
+      educational games, cooking, gardening, ffmpeg, Godot and Google Apps Script, plus a plain-description
+      search for &ldquo;browser game&rdquo; &mdash; and fifteen <code>repo:owner/name</code> searches to
+      confirm each finalist's and each re-checked project's licence, forks, issues and dates. That last set is what caught the licence
+      change: facet was queried only because it was on the re-check list, and came back MIT. Unchanged for an
+      eighth week: the <code>gh</code> command line reaches GitHub's search API, and
+      <code>repos/{owner}/{repo}</code> is still refused for anyone else's repository, so contributor lists and
+      release histories are not available and the Risk lines lean on forks, open issues and push dates instead.
+      READMEs came from <code>raw.githubusercontent.com</code>; two of this week's candidates had no README at
+      that address and are described from metadata only, which is said where it applies.
     </div>
 
     <div class="aside">
       <span class="label">How I checked each pick</span>
-      Age, licence, who owns it, forks against stars, how recently it was pushed, and a full read of the
-      README for warning signs (installs that pipe a script into your shell, accounts, telemetry,
-      subscriptions, platforms it never claims to support). Stars came last, because they are the easiest
-      number to fake. Two hosted addresses were requested and answered &mdash; librehold.org returns a
-      working landing page with a play button, and mathua.com returns a page but is a JavaScript
-      application a plain fetch cannot read, which is why its no-account claim is attributed to its README
-      above. Nothing was cloned, downloaded or run.
+      Age, licence, who owns it, forks against stars, how recently it was pushed, and a full read of the README
+      for warning signs (installs that pipe a script into your shell, accounts, telemetry, subscriptions,
+      platforms it never claims to support). Stars came last, because they are the easiest number to fake. One
+      extra check this week: ThreeRT's releases page was requested directly, which is how the &ldquo;no
+      binaries at all&rdquo; line above is known rather than guessed. Nothing was cloned, downloaded or run.
     </div>
 
     <div class="feedback">

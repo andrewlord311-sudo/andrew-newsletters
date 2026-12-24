@@ -307,3 +307,59 @@ All reported `NOASSERTION` on the date shown. Check again before dismissing.
 - gh-game 2/2/0, gh-video 2/1/0, gh-vault 1/1/0 all positive. gh-video took two slots this week (the cap).
 - **gh-photo 0/0/1** (4th week unsearched) and **gh-optics 0/0/1** (2nd week unsearched).
 - gh-teaching used for the second time (introduced 10.12.26, still unrated).
+
+- Ariestar/obsidian-dragger — 24.12.26 (MIT; Obsidian block drag-and-drop, community-store install, 229 tests claimed. Never names iPad/iOS; Android tested)
+- micooz/ossia — 24.12.26 (GPL-3.0 app, some optional model weights CC BY-NC 4.0, some transcription tools AGPL-3.0; Rust notation editor for macOS/Windows driven by an agent over MCP. Was on the radar 17.12.26 at 41★/9f saying "look in a month"; promoted a week early at 51★/11f on the README rather than the numbers. Installers unsigned, macOS app not notarized)
+- ncoevoet/facet — 24.12.26 (**MIT as of this week, after ten consecutive weeks of NOASSERTION re-checks from 19.10.26** — the re-check list's first payout. Local photo scoring/culling, 9 dimensions, bursts/blinks/dupes, 465★/45f. Default models TOPIQ/LIQE/InsightFace are non-commercial; `licensing.mode: commercial` swaps them. MCP endpoint on by default; models download from HF/GitHub/Google. First gh-photo pick since CalibRaw 19.11.26, which was rated down)
+- meshy-dev/ThreeRT — 24.12.26 (MIT; native three.js runtime with real-time path tracing, projects slot, explicitly "learn from, don't install" — **no releases, no binaries**, build needs Rust + Node 24 + Bun. Created 10.11.26, 44 days)
+- Open-Historia/open-historia — 24.12.26 (AGPL-3.0 code, scenarios + bundled Scott Buckley music CC BY 4.0; browser grand strategy at openhistoria.com, LLM-run nations you negotiate with. **Browser version needs your own AI provider key**, or a local Ollama/LM Studio. 208★/91f — best fork ratio of the issue. Self-hosting needs no Docker)
+
+## On the radar, 24.12.26 (mentioned, not a pick)
+- ashuttl/linecast — 24.12.26 (MIT, 725★/28f, created 5.3.26, pushed daily. Terminal weather/sun/moon/tides/radar/maps/planetarium, pure Python, no accounts or API keys. `brew install linecast` or `uvx linecast weather`. Lost the slot on room only — next in line for a light weekend pick. Caveats: a `curl … | sh` install is ALSO documented (do not use it), and with no saved location it geolocates by IP. UK tides unconfirmed.)
+- sunstrikes/auto-fingering — 24.12.26 (Apache-2.0, 21★/5f, created 16.11.26 so 38 days. Browser-only MusicXML piano auto-fingering, beam-search DP, 88-key hand view, Web MIDI. Too thin at 21★. README NOT read: not at raw/main/README.md, default branch is not `main` — check before picking.)
+- copperheadhq/copperhead — 24.12.26 (Apache-2.0, 794★/**193f** — 4:1, real use. Agent that edits KiCad .kicad_sch/.kicad_pcb directly and verifies with kicad-cli ERC/DRC. Held back by 439 open issues, "Status: early", and the README's own line that the agent loop is not yet proven end to end with a live model. `check`/`explain`/`export bom` make no model calls. Needs KiCad 8+, Node 20+, and a Codex/Cursor/Claude login or an API key.)
+- cofade/open-garden-planner — 24.12.26 (GPL-3.0, 43★/13f. CAD-precise garden plans, 3D view, sun/shade simulation, harvest tracking — fits the vine and the fig. Left out because it is Windows-only, against his stated dislike.)
+
+## Rejected for a safety rule or star pattern, 24.12.26
+- playopenz/OpenZ (438★, GPL-3.0, fan remake of Z 1996), Jared-woodruff/TA-Reborn (53★, GPL-3.0, clean-room Rust
+  reimplementation of the 1997 RTS), Claudio5702/Cristalis (NOASSERTION, Xbox 360 static recompilation),
+  Ale7208/Geometry-Dash-Webport (61★/**108f**, NO licence, browser port of a current commercial platformer),
+  sganggs/Stronghold-Protocol (2,013★/436f, GPL-3.0, unofficial fan remake) — rule 3, every week.
+- **New cluster: game trainers / "Full Version 2026" repos.** satoshi468/STS2-Ascension-Forge (56★, NONE),
+  ramijmandal00/Slay-The-Spire-2-Kizar-Companion (53★, NONE), barepixels/gems-game-enhancement (100★, NONE),
+  siru4u4u-boop/empire-earth-3-strategy (100★, MIT), ashaku1/spongebob-squarepants-monopoly-board (100★, MIT),
+  emmanuelvassquez429-rgb/Shapez-2-Shift-Logic-Expansion (52★, NONE). All ~100★/0f from near-identical accounts;
+  cheat panels and cracked-software listings. Rules 2 and 3. Expect these to keep topping game topic searches.
+- gamedev-skills/awesome-gamedev-agent-skills (17,673★), kajisho5/ffmpeg-skill (18,625★), EL4CTEO/blender-skills
+  (7,252★), iart-ai/motion-skills (3,605★), iart-ai/manim-skills, qualixar/brief2mp4, jaakla/openmapstack-skills,
+  abdelaalimouid/qgis-agent, kiselas/every-frame-is-code, Leonxlnx/cook, fahniazz/shorts-studio-skills — prompt/skill
+  packs rather than software. Rule 6 + stated dislike. They now dominate the games, manim, QGIS and ffmpeg topics.
+- inikolax/remiqora (417★/59f, MIT) and FurhanShaikh/musicgen-forge, abdelkhalk93-star/audiocraft-finetune-lab
+  (both NONE) — local text-to-music studios: prompt in, finished track out. The slop he dislikes. Third week.
+- danielwh2/ply2d (3,108★/245f, MIT, created 20.11.26 so 34 days) — eligible on age, left out as substantially an
+  agent skill plus engine, and 3,108★ in five weeks is rule 6 territory. Revisit if the engine half matures.
+- iandchasse/silkscreen-pcb (616★, CERN-OHL-S-2.0) — open *hardware* licence, not an OSI-approved software
+  licence, so rule 2 is not satisfied as written. Noting the reasoning so it is not re-litigated each week.
+
+## Licence re-checks, 24.12.26 — week ten. **One moved.**
+- **ncoevoet/facet — NOW MIT** (was NOASSERTION every week from 19.10.26). 465★/45f, pushed 24.12.26.
+  Promoted straight to a pick this week. Remove from this list.
+- paulrosen/abcjs — still NOASSERTION, pushed 14.12.26, 2,384★/389f, 276 open issues. Tenth week. Still the
+  one that matters most.
+- lodebar2026/dolce — still NOASSERTION (10th week), 144★/39f, pushed 24.12.26.
+- zacharyfmarion/ori-studio — still NOASSERTION, pushed 24.12.26, 45★/10f, 86 open issues.
+- davidmonterocrespo24/velxio — still NOASSERTION, pushed 24.12.26, now 4,640★/534f.
+- seehiong/noteflow — still no licence, 200★/16f, pushed 19.12.26.
+- **New to the list: arwidcool/BetterSPICE** — NOASSERTION, 866★/74f, pushed 17.12.26. Circuit simulator that
+  shows live wire voltages as you draw, with ngspice-matching analyses. Directly on his electronics interest;
+  re-pick the day it gets a licence.
+
+## Ratings read at 24.12.26 (drove this week's emphasis)
+- **No new ratings since the 3.12.26 rows** — second week running. The 10.12 and 17.12 picks are all still
+  unrated, so the steer is unchanged: gh-music 4/2/1 (best area, kept one slot), gh-game 2/2/0, gh-vault 1/1/0,
+  gh-video 2/1/0 all positive. gh-video rested this week after taking two slots on 17.12.
+- **gh-photo 0/0/1 — searched again and picked anyway**, breaking the rest, because facet's licence changed.
+  Flagged in the issue as "a licence appearing is a harder fact than one rating".
+- **gh-optics 0/0/1** — third week unsearched.
+- gh-origami 0/1/0 — not searched for a pick, but origami topic was swept (nothing licensed).
+- gh-code used for the second time (introduced 10.12.26, still unrated). gh-teaching not used this week.
