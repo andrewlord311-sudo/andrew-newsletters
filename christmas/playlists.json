@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-26",
  "playlists": [
   {
    "id": "before-1900",
@@ -495,6 +495,48 @@
      "work": "Welcome All Wonders: In the Beginning",
      "who": "Choir of The Queen's College, Oxford",
      "note": "Opening movement of his 2011 Christmas cantata, written for the choir that recorded it."
+    },
+    {
+     "v": "PANsrAzIN-Y",
+     "composer": "Jacob Handl (Gallus)",
+     "work": "Mirabile mysterium",
+     "who": "",
+     "note": "1586. Chromatic voice-leading used as theological argument — the natures are exchanged in the harmony."
+    },
+    {
+     "v": "IP7ueFjUSjk",
+     "composer": "Mendelssohn",
+     "work": "Vom Himmel hoch, chorale cantata MWV A 10",
+     "who": "Kay Johannsen",
+     "note": "1831, unpublished in his lifetime: a Bach chorale cantata written two years after he revived the St Matthew Passion."
+    },
+    {
+     "v": "AHayVNRvDWM",
+     "composer": "Sibelius",
+     "work": "Five Christmas Songs, Op. 1 no. 4 — Giv mig ej glans",
+     "who": "Monica Groop",
+     "note": "His Opus 1 is a set of Christmas songs, assembled 1895–1913 and numbered only in 1930–31."
+    },
+    {
+     "v": "giVJkaNYNHA",
+     "composer": "Penderecki",
+     "work": "Symphony no. 2, 'Christmas'",
+     "who": "",
+     "note": "1979–80, one movement, 35 minutes. Stille Nacht surfaces three times and is never given its second phrase."
+    },
+    {
+     "v": "-HQ6gdoYjig",
+     "composer": "Herzogenberg",
+     "work": "Die Geburt Christi, Op. 90",
+     "who": "",
+     "note": "1894. The Leipzig Bach-Verein's co-founder writing his own Bach oratorio, for the Strasbourg Lutheran church."
+    },
+    {
+     "v": "bjkunX78csw",
+     "composer": "Abbie Betinis",
+     "work": "A Night for Being Silent",
+     "who": "",
+     "note": "Third generation of a family that has written a new carol every Christmas since the 1920s."
     }
    ]
   }

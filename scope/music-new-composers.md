@@ -20,3 +20,4 @@ issues and Andrew's taste note.)
 | Mihkel Kerem | 1981 | Estonia/UK | 2026-12-05 | New music |
 | Rihards Dubra | 1964 | Latvia | 2026-12-12 | New music |
 | David Bednall | 1979 | UK | 2026-12-19 | New music |
+| Abbie Betinis | 1980 | USA | 2026-12-26 | New music |
